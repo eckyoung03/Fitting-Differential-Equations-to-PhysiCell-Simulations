@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<behavior_rulesets>
+  <behavior_ruleset name="cancer">
+    <behavior name="cycle entry">
+      <type>setter</type>
+      <mediator>decreasing_dominant</mediator>
+      <decreasing_signals>
+        <aggregator>multivariate_hill</aggregator>
+        <max_response>0.0</max_response>
+        <signal name="pressure" type="partial_hill">
+          <applies_to_dead>0</applies_to_dead>
+          <half_max>1.0</half_max>
+          <hill_power>4.0</hill_power>
+        </signal>
+      </decreasing_signals>
+      <increasing_signals>
+        <aggregator>multivariate_hill</aggregator>
+        <max_response>0.00093</max_response>
+        <signal name="oxygen" type="partial_hill">
+          <applies_to_dead>0</applies_to_dead>
+          <half_max>21.5</half_max>
+          <hill_power>4.0</hill_power>
+        </signal>
+      </increasing_signals>
+    </behavior>
+    <behavior name="transform to invasive cancer">
+      <type>setter</type>
+      <mediator>decreasing_dominant</mediator>
+      <decreasing_signals>
+        <aggregator>multivariate_hill</aggregator>
+        <max_response>0.0</max_response>
+        <signal name="oxygen" type="partial_hill">
+          <applies_to_dead>0</applies_to_dead>
+          <half_max>7.5</half_max>
+          <hill_power>5.0</hill_power>
+        </signal>
+      </decreasing_signals>
+    </behavior>
+  </behavior_ruleset>
+  <behavior_ruleset name="invasive cancer">
+    <behavior name="transform to cancer">
+      <type>setter</type>
+      <mediator>decreasing_dominant</mediator>
+      <increasing_signals>
+        <aggregator>multivariate_hill</aggregator>
+        <max_response>0.01</max_response>
+        <signal name="oxygen" type="partial_hill">
+          <applies_to_dead>0</applies_to_dead>
+          <half_max>7.5</half_max>
+          <hill_power>5.0</hill_power>
+        </signal>
+      </increasing_signals>
+    </behavior>
+  </behavior_ruleset>
+</behavior_rulesets>

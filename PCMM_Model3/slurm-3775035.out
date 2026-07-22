@@ -1,0 +1,117 @@
+Starting on Wed Nov 19 15:09:51 EST 2025
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model3/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model3/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model3/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model3/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model3/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model3/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+Running Sampling 3 requiring 25 simulations...
+	Running simulation: 73...
+	Running simulation: 51...
+	Running simulation: 52...
+	Running simulation: 53...
+	Running simulation: 54...
+	Running simulation: 55...
+
+WARNING: Simulation 73 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/73/output.err for more information.
+
+	Running simulation: 56...
+	Running simulation: 57...
+
+WARNING: Simulation 54 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/54/output.err for more information.
+
+	Running simulation: 58...
+	Running simulation: 59...
+	Running simulation: 60...
+	Running simulation: 61...
+	Running simulation: 62...
+
+WARNING: Simulation 59 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/59/output.err for more information.
+
+	Running simulation: 63...
+	Running simulation: 64...
+
+WARNING: Simulation 60 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/60/output.err for more information.
+
+	Running simulation: 65...
+
+WARNING: Simulation 64 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/64/output.err for more information.
+
+	Running simulation: 66...
+	Running simulation: 67...
+	Running simulation: 68...
+	Running simulation: 69...
+
+WARNING: Simulation 65 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/65/output.err for more information.
+
+	Running simulation: 70...
+	Running simulation: 71...
+	Running simulation: 72...
+
+WARNING: Simulation 69 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/69/output.err for more information.
+
+	Running simulation: 74...
+	Running simulation: 75...
+
+WARNING: Simulation 70 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/70/output.err for more information.
+
+
+WARNING: Simulation 74 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/74/output.err for more information.
+
+
+WARNING: Simulation 75 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/75/output.err for more information.
+
+Finished Sampling 3.
+	- Consists of 16 simulations.
+	- Scheduled 25 simulations to complete this Sampling.
+	- Successful completion of 15 simulations. (*)
+
+(*) Some simulations did not complete successfully. Check the output.err files for more information.
+
+--------------------------------------------------
+
+Finished on Wed Nov 19 17:02:19 EST 2025

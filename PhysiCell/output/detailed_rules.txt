@@ -1,0 +1,10 @@
+Cell Hypothesis Rules (detailed)
+
+In cancer cells:
+pressure decreases cycle entry from 0 towards 0 with a Hill response, with half-max 1 and Hill power 4.
+oxygen increases cycle entry from 0 towards 0.00093 with a Hill response, with half-max 21.5 and Hill power 4.
+oxygen decreases transform to invasive cancer from 0.01 towards 0 with a Hill response, with half-max 7.5 and Hill power 5.
+
+In invasive cancer cells:
+oxygen increases transform to cancer from 0 towards 0.01 with a Hill response, with half-max 7.5 and Hill power 5.
+

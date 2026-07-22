@@ -1,0 +1,7 @@
+cancer,pressure,decreases,cycle entry,0,1,4,0
+cancer,oxygen,increases,cycle entry,0.00093,21.5,4,0
+cancer,oxygen,decreases,transform to invasive cancer,0,7.5,5,0
+invasive cancer,oxygen,increases,transform to cancer,0.01,7.5,5,0
+cancer,drug,increases,apoptosis,5e-03,0.5,4,0
+cancer,dead,increases,debris secretion,1,0.5,10,1
+invasive cancer,dead,increases,debris secretion,1,0.5,10,1

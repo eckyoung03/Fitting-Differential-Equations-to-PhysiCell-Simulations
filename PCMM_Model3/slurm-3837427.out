@@ -1,0 +1,378 @@
+Starting on Sat Jan 24 22:54:24 EST 2026
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model3/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model3/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model3/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model3/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model3/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model3/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+Running Sampling 7 requiring 100 simulations...
+	Running simulation: 10185...
+	Running simulation: 10186...
+	Running simulation: 10187...
+	Running simulation: 10188...
+	Running simulation: 10189...
+	Running simulation: 10190...
+	Running simulation: 10191...
+	Running simulation: 10192...
+	Running simulation: 10193...
+	Running simulation: 10194...
+	Running simulation: 10195...
+	Running simulation: 10196...
+	Running simulation: 10197...
+	Running simulation: 10198...
+
+WARNING: Simulation 10195 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10195/output.err for more information.
+
+	Running simulation: 10199...
+	Running simulation: 10200...
+	Running simulation: 10201...
+	Running simulation: 10202...
+
+WARNING: Simulation 10199 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10199/output.err for more information.
+
+	Running simulation: 10203...
+	Running simulation: 10204...
+	Running simulation: 10205...
+
+WARNING: Simulation 10202 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10202/output.err for more information.
+
+	Running simulation: 10206...
+	Running simulation: 10207...
+	Running simulation: 10208...
+
+WARNING: Simulation 10206 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10206/output.err for more information.
+
+	Running simulation: 10209...
+
+WARNING: Simulation 10208 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10208/output.err for more information.
+
+	Running simulation: 10210...
+
+WARNING: Simulation 10207 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10207/output.err for more information.
+
+	Running simulation: 10211...
+	Running simulation: 10212...
+	Running simulation: 10213...
+	Running simulation: 10214...
+
+WARNING: Simulation 10211 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10211/output.err for more information.
+
+	Running simulation: 10215...
+
+WARNING: Simulation 10212 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10212/output.err for more information.
+
+	Running simulation: 10216...
+
+WARNING: Simulation 10214 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10214/output.err for more information.
+
+	Running simulation: 10217...
+
+WARNING: Simulation 10216 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10216/output.err for more information.
+
+	Running simulation: 10218...
+	Running simulation: 10219...
+
+WARNING: Simulation 10215 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10215/output.err for more information.
+
+	Running simulation: 10220...
+
+WARNING: Simulation 10217 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10217/output.err for more information.
+
+	Running simulation: 10221...
+
+WARNING: Simulation 10218 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10218/output.err for more information.
+
+	Running simulation: 10222...
+
+WARNING: Simulation 10219 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10219/output.err for more information.
+
+	Running simulation: 10223...
+	Running simulation: 10224...
+
+WARNING: Simulation 10222 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10222/output.err for more information.
+
+	Running simulation: 10225...
+
+WARNING: Simulation 10223 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10223/output.err for more information.
+
+	Running simulation: 10226...
+
+WARNING: Simulation 10221 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10221/output.err for more information.
+
+	Running simulation: 10227...
+
+WARNING: Simulation 10225 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10225/output.err for more information.
+
+	Running simulation: 10228...
+
+WARNING: Simulation 10224 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10224/output.err for more information.
+
+	Running simulation: 10229...
+
+WARNING: Simulation 10226 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10226/output.err for more information.
+
+	Running simulation: 10230...
+
+WARNING: Simulation 10227 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10227/output.err for more information.
+
+	Running simulation: 10231...
+
+WARNING: Simulation 10228 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10228/output.err for more information.
+
+	Running simulation: 10232...
+	Running simulation: 10233...
+	Running simulation: 10234...
+
+WARNING: Simulation 10231 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10231/output.err for more information.
+
+	Running simulation: 10235...
+
+WARNING: Simulation 10232 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10232/output.err for more information.
+
+	Running simulation: 10236...
+
+WARNING: Simulation 10233 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10233/output.err for more information.
+
+	Running simulation: 10237...
+
+WARNING: Simulation 10235 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10235/output.err for more information.
+
+	Running simulation: 10238...
+
+WARNING: Simulation 10234 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10234/output.err for more information.
+
+	Running simulation: 10239...
+
+WARNING: Simulation 10236 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10236/output.err for more information.
+
+	Running simulation: 10240...
+
+WARNING: Simulation 10238 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10238/output.err for more information.
+
+	Running simulation: 10241...
+
+WARNING: Simulation 10239 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10239/output.err for more information.
+
+	Running simulation: 10242...
+
+WARNING: Simulation 10240 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10240/output.err for more information.
+
+	Running simulation: 10243...
+
+WARNING: Simulation 10237 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10237/output.err for more information.
+
+	Running simulation: 10244...
+
+WARNING: Simulation 10242 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10242/output.err for more information.
+
+	Running simulation: 10245...
+
+WARNING: Simulation 10241 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10241/output.err for more information.
+
+	Running simulation: 10246...
+
+WARNING: Simulation 10245 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10245/output.err for more information.
+
+	Running simulation: 10247...
+
+WARNING: Simulation 10244 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10244/output.err for more information.
+
+	Running simulation: 10248...
+
+WARNING: Simulation 10246 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10246/output.err for more information.
+
+	Running simulation: 10249...
+
+WARNING: Simulation 10243 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10243/output.err for more information.
+
+	Running simulation: 10250...
+
+WARNING: Simulation 10247 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10247/output.err for more information.
+
+	Running simulation: 10251...
+
+WARNING: Simulation 10250 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10250/output.err for more information.
+
+	Running simulation: 10252...
+
+WARNING: Simulation 10252 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10252/output.err for more information.
+
+	Running simulation: 10253...
+
+WARNING: Simulation 10248 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10248/output.err for more information.
+
+	Running simulation: 10254...
+
+WARNING: Simulation 10249 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10249/output.err for more information.
+
+	Running simulation: 10255...
+
+WARNING: Simulation 10251 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10251/output.err for more information.
+
+	Running simulation: 10256...
+
+WARNING: Simulation 10255 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10255/output.err for more information.
+
+	Running simulation: 10257...
+
+WARNING: Simulation 10253 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10253/output.err for more information.
+
+	Running simulation: 10258...
+	Running simulation: 10259...
+
+WARNING: Simulation 10258 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10258/output.err for more information.
+
+	Running simulation: 10260...
+
+WARNING: Simulation 10257 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10257/output.err for more information.
+
+	Running simulation: 10261...
+	Running simulation: 10262...
+
+WARNING: Simulation 10261 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10261/output.err for more information.
+
+	Running simulation: 10263...
+
+WARNING: Simulation 10259 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10259/output.err for more information.
+
+	Running simulation: 10264...
+
+WARNING: Simulation 10260 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10260/output.err for more information.
+
+	Running simulation: 10265...
+
+WARNING: Simulation 10262 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10262/output.err for more information.
+
+	Running simulation: 10266...
+
+WARNING: Simulation 10263 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10263/output.err for more information.
+
+	Running simulation: 10267...
+
+WARNING: Simulation 10265 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10265/output.err for more information.
+
+	Running simulation: 10268...
+
+WARNING: Simulation 10267 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10267/output.err for more information.
+
+	Running simulation: 10269...
+	Running simulation: 10270...
+
+WARNING: Simulation 10268 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10268/output.err for more information.
+
+	Running simulation: 10271...
+
+WARNING: Simulation 10269 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10269/output.err for more information.
+
+	Running simulation: 10272...
+
+WARNING: Simulation 10270 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10270/output.err for more information.
+
+	Running simulation: 10273...
+
+WARNING: Simulation 10272 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10272/output.err for more information.
+
+	Running simulation: 10274...
+	Running simulation: 10275...
+
+WARNING: Simulation 10271 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10271/output.err for more information.
+
+	Running simulation: 10276...
+
+WARNING: Simulation 10275 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10275/output.err for more information.
+
+	Running simulation: 10277...
+
+WARNING: Simulation 10273 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10273/output.err for more information.
+
+	Running simulation: 10278...
+
+WARNING: Simulation 10274 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10274/output.err for more information.
+
+	Running simulation: 10279...
+
+WARNING: Simulation 10277 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10277/output.err for more information.
+
+	Running simulation: 10280...
+
+WARNING: Simulation 10276 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10276/output.err for more information.
+
+	Running simulation: 10281...
+
+WARNING: Simulation 10280 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10280/output.err for more information.
+
+	Running simulation: 10282...
+
+WARNING: Simulation 10279 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10279/output.err for more information.
+
+	Running simulation: 10283...
+
+WARNING: Simulation 10278 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10278/output.err for more information.
+
+	Running simulation: 10284...
+
+WARNING: Simulation 10281 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10281/output.err for more information.
+
+
+WARNING: Simulation 10282 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10282/output.err for more information.
+
+
+WARNING: Simulation 10284 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10284/output.err for more information.
+
+
+WARNING: Simulation 10283 failed. Please check /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/10283/output.err for more information.
+
+Finished Sampling 7.
+	- Consists of 28 simulations.
+	- Scheduled 100 simulations to complete this Sampling.
+	- Successful completion of 28 simulations. (*)
+
+(*) Some simulations did not complete successfully. Check the output.err files for more information.
+
+--------------------------------------------------
+
+Finished on Sun Jan 25 06:59:57 EST 2026

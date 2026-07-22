@@ -1,0 +1,2692 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with PhysiCell (http://PhysiCell.MathCancer.org/) -->
+<svg 
+ xmlns:dc="http://purl.org/dc/elements/1.1/" 
+ xmlns:cc="http://creativecommons.org/ns#" 
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+ xmlns:svg="http://www.w3.org/2000/svg" 
+ xmlns="http://www.w3.org/2000/svg" 
+ version="1.1" 
+ width="1000" 
+ height="1070" 
+ id="svg2">
+  <rect x="0" y="0" width="1000" height="1070" stroke-width="2" stroke="white" fill="white"/>
+  <text x="12.5" y="30"
+   font-family="Arial" font-size="25" fill="black" >
+   Current time: 1 days, 7 hours, and 0.00 minutes, z = 0.00 &#956;m
+  </text>
+  <text x="12.5" y="57.5"
+   font-family="Arial" font-size="23.75" fill="black" >
+   663 agents
+  </text>
+ <g id="tissue" 
+    transform="translate(0,1070) scale(1,-1)">
+  <g id="ECM">
+  </g>
+  <g id="cells">
+   <g id="cell0" type="cancer" dead="false" >
+  <circle cx="435.727" cy="263.515" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="435.727" cy="263.515" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell1" type="cancer" dead="false" >
+  <circle cx="442.321" cy="282.972" r="8.38454" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="442.321" cy="282.972" r="5.04168" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell2" type="cancer" dead="false" >
+  <circle cx="492.48" cy="253.266" r="8.3609" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="492.48" cy="253.266" r="5.03204" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell3" type="cancer" dead="false" >
+  <circle cx="464.535" cy="134.888" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="464.535" cy="134.888" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell4" type="cancer" dead="false" >
+  <circle cx="510.03" cy="280.776" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="510.03" cy="280.776" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell5" type="cancer" dead="false" >
+  <circle cx="532.454" cy="221.747" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="532.454" cy="221.747" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell6" type="cancer" dead="false" >
+  <circle cx="546.736" cy="269.342" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="546.736" cy="269.342" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell7" type="cancer" dead="false" >
+  <circle cx="563.69" cy="276.251" r="8.25826" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="563.69" cy="276.251" r="4.98429" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell8" type="cancer" dead="false" >
+  <circle cx="578.358" cy="54.3583" r="8.09048" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="578.358" cy="54.3583" r="4.90547" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell9" type="cancer" dead="false" >
+  <circle cx="400.802" cy="322.272" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="400.802" cy="322.272" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell10" type="cancer" dead="false" >
+  <circle cx="404.703" cy="305.971" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="404.703" cy="305.971" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell11" type="cancer" dead="false" >
+  <circle cx="450.466" cy="296.082" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="450.466" cy="296.082" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell12" type="cancer" dead="false" >
+  <circle cx="462.341" cy="313.267" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="462.341" cy="313.267" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell13" type="cancer" dead="false" >
+  <circle cx="476.79" cy="312.119" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="476.79" cy="312.119" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell14" type="cancer" dead="false" >
+  <circle cx="494.262" cy="277.956" r="8.34317" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="494.262" cy="277.956" r="5.02416" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell15" type="cancer" dead="false" >
+  <circle cx="518.141" cy="214.543" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="518.141" cy="214.543" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell16" type="cancer" dead="false" >
+  <circle cx="512.84" cy="296.615" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="512.84" cy="296.615" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell17" type="cancer" dead="false" >
+  <circle cx="553.112" cy="311.337" r="8.32543" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="553.112" cy="311.337" r="5.01617" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell18" type="cancer" dead="false" >
+  <circle cx="566.989" cy="318.904" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.989" cy="318.904" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell19" type="cancer" dead="false" >
+  <circle cx="579.61" cy="276.743" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="579.61" cy="276.743" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell20" type="cancer" dead="false" >
+  <circle cx="637.521" cy="299.452" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="637.521" cy="299.452" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell21" type="cancer" dead="false" >
+  <circle cx="378.746" cy="288.279" r="7.75912" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="378.746" cy="288.279" r="4.71248" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell22" type="cancer" dead="false" >
+  <circle cx="392.184" cy="335.854" r="8.40632" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="392.184" cy="335.854" r="5.04976" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell23" type="cancer" dead="false" >
+  <circle cx="409.135" cy="335.803" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="409.135" cy="335.803" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell24" type="cancer" dead="false" >
+  <circle cx="420.392" cy="303.31" r="7.87851" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="420.392" cy="303.31" r="4.78096" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell25" type="cancer" dead="false" >
+  <circle cx="391.632" cy="296.582" r="8.41136" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="391.632" cy="296.582" r="5.05133" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell26" type="invasive cancer" dead="false" >
+  <circle cx="494.371" cy="330.298" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="494.371" cy="330.298" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell27" type="cancer" dead="false" >
+  <circle cx="490.213" cy="317.672" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="490.213" cy="317.672" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell28" type="cancer" dead="false" >
+  <circle cx="511.723" cy="314.154" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="511.723" cy="314.154" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell29" type="cancer" dead="false" >
+  <circle cx="499.512" cy="306.124" r="8.4076" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="499.512" cy="306.124" r="5.05018" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell30" type="invasive cancer" dead="true" >
+  <circle cx="540.739" cy="302.579" r="3.92767" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="540.739" cy="302.579" r="2.84137" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell31" type="cancer" dead="false" >
+  <circle cx="565.037" cy="334.557" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="565.037" cy="334.557" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell32" type="cancer" dead="false" >
+  <circle cx="578.059" cy="292.649" r="8.41212" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="578.059" cy="292.649" r="5.05153" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell33" type="cancer" dead="false" >
+  <circle cx="628.308" cy="253.021" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="628.308" cy="253.021" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell34" type="cancer" dead="false" >
+  <circle cx="624.292" cy="308.45" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.292" cy="308.45" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell35" type="cancer" dead="false" >
+  <circle cx="656.136" cy="296.901" r="7.00853" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="656.136" cy="296.901" r="4.29139" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell633" type="cancer" dead="false" >
+  <circle cx="348.065" cy="355.133" r="8.33257" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="348.065" cy="355.133" r="5.01941" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell37" type="cancer" dead="false" >
+  <circle cx="330.088" cy="331.491" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="330.088" cy="331.491" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell38" type="cancer" dead="false" >
+  <circle cx="367.822" cy="314.855" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="367.822" cy="314.855" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell39" type="cancer" dead="false" >
+  <circle cx="400.735" cy="349.304" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="400.735" cy="349.304" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell40" type="cancer" dead="false" >
+  <circle cx="416.549" cy="350.114" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="416.549" cy="350.114" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell41" type="cancer" dead="false" >
+  <circle cx="446.501" cy="326.671" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="446.501" cy="326.671" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell42" type="cancer" dead="false" >
+  <circle cx="452.409" cy="341.382" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="452.409" cy="341.382" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell43" type="cancer" dead="false" >
+  <circle cx="477.642" cy="342.324" r="6.88508" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="477.642" cy="342.324" r="4.20651" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell44" type="cancer" dead="false" >
+  <circle cx="489.663" cy="350.096" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="489.663" cy="350.096" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell45" type="cancer" dead="false" >
+  <circle cx="514.933" cy="359.641" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="514.933" cy="359.641" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell46" type="cancer" dead="false" >
+  <circle cx="539.894" cy="283.946" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="539.894" cy="283.946" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell47" type="cancer" dead="false" >
+  <circle cx="552.028" cy="343.429" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="552.028" cy="343.429" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell48" type="cancer" dead="false" >
+  <circle cx="579.115" cy="308.575" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="579.115" cy="308.575" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell49" type="cancer" dead="false" >
+  <circle cx="577.084" cy="344.774" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="577.084" cy="344.774" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell646" type="cancer" dead="false" >
+  <circle cx="636.683" cy="316.914" r="7.92635" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="636.683" cy="316.914" r="4.82094" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell51" type="cancer" dead="false" >
+  <circle cx="632.289" cy="331.622" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="632.289" cy="331.622" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell52" type="cancer" dead="false" >
+  <circle cx="666.538" cy="341.419" r="8.38073" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="666.538" cy="341.419" r="5.04069" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell53" type="cancer" dead="false" >
+  <circle cx="318.947" cy="342.426" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="318.947" cy="342.426" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell54" type="cancer" dead="false" >
+  <circle cx="352.672" cy="382.222" r="8.33257" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="352.672" cy="382.222" r="5.01941" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell55" type="cancer" dead="false" >
+  <circle cx="366.178" cy="365.921" r="6.83713" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="366.178" cy="365.921" r="4.12773" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell56" type="cancer" dead="false" >
+  <circle cx="388.889" cy="312.13" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="388.889" cy="312.13" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell57" type="cancer" dead="false" >
+  <circle cx="394.121" cy="363.802" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="394.121" cy="363.802" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell58" type="cancer" dead="false" >
+  <circle cx="431.165" cy="343.78" r="8.41175" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="431.165" cy="343.78" r="5.05143" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell59" type="cancer" dead="false" >
+  <circle cx="388.918" cy="276.973" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="388.918" cy="276.973" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell60" type="cancer" dead="false" >
+  <circle cx="402.918" cy="269.478" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="402.918" cy="269.478" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell61" type="cancer" dead="false" >
+  <circle cx="494.447" cy="373.095" r="7.46429" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="494.447" cy="373.095" r="4.54357" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell62" type="cancer" dead="false" >
+  <circle cx="493.101" cy="292.954" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="493.101" cy="292.954" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell63" type="cancer" dead="false" >
+  <circle cx="550.938" cy="327.19" r="8.36849" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="550.938" cy="327.19" r="5.03512" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell64" type="cancer" dead="false" >
+  <circle cx="598.863" cy="264.581" r="8.41016" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="598.863" cy="264.581" r="5.05098" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell65" type="cancer" dead="true" >
+  <circle cx="550.112" cy="359.292" r="1.74522" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="550.112" cy="359.292" r="1.69589" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell66" type="cancer" dead="false" >
+  <circle cx="564.104" cy="354.425" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="564.104" cy="354.425" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell67" type="cancer" dead="false" >
+  <circle cx="602.133" cy="324.355" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="602.133" cy="324.355" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell68" type="cancer" dead="false" >
+  <circle cx="618.15" cy="323.359" r="8.40801" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="618.15" cy="323.359" r="5.05031" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell69" type="cancer" dead="false" >
+  <circle cx="666.945" cy="371.309" r="7.99992" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="666.945" cy="371.309" r="4.84908" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell70" type="cancer" dead="false" >
+  <circle cx="707.339" cy="324.854" r="7.81703" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="707.339" cy="324.854" r="4.76046" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell71" type="cancer" dead="false" >
+  <circle cx="680.062" cy="363.124" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="680.062" cy="363.124" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell72" type="cancer" dead="false" >
+  <circle cx="287.228" cy="362.814" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="287.228" cy="362.814" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell73" type="cancer" dead="false" >
+  <circle cx="277.22" cy="350.306" r="8.4076" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="277.22" cy="350.306" r="5.05018" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell74" type="cancer" dead="false" >
+  <circle cx="305.877" cy="381.767" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="305.877" cy="381.767" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell75" type="cancer" dead="false" >
+  <circle cx="376.143" cy="376.135" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="376.143" cy="376.135" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell76" type="cancer" dead="false" >
+  <circle cx="337.362" cy="307.363" r="8.38891" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="337.362" cy="307.363" r="5.0434" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell77" type="cancer" dead="false" >
+  <circle cx="421.361" cy="380.878" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="421.361" cy="380.878" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell78" type="invasive cancer" dead="false" >
+  <circle cx="354.025" cy="-0.016363" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="354.025" cy="-0.016363" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell79" type="cancer" dead="false" >
+  <circle cx="469.671" cy="375.147" r="8.40925" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="469.671" cy="375.147" r="5.0507" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell80" type="cancer" dead="false" >
+  <circle cx="469.778" cy="391.122" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="469.778" cy="391.122" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell81" type="cancer" dead="false" >
+  <circle cx="483.433" cy="382.861" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="483.433" cy="382.861" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell82" type="cancer" dead="false" >
+  <circle cx="509.334" cy="374.854" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="509.334" cy="374.854" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell83" type="cancer" dead="false" >
+  <circle cx="528.157" cy="382.187" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="528.157" cy="382.187" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell84" type="cancer" dead="false" >
+  <circle cx="549.303" cy="384.625" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="549.303" cy="384.625" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell85" type="cancer" dead="false" >
+  <circle cx="566.884" cy="370.255" r="8.35404" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.884" cy="370.255" r="5.02894" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell589" type="cancer" dead="false" >
+  <circle cx="579.211" cy="360.437" r="8.403" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="579.211" cy="360.437" r="5.04863" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell87" type="cancer" dead="false" >
+  <circle cx="634.883" cy="279.558" r="8.23948" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="634.883" cy="279.558" r="4.97503" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell88" type="cancer" dead="false" >
+  <circle cx="613.52" cy="372.499" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="613.52" cy="372.499" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell89" type="cancer" dead="false" >
+  <circle cx="703.172" cy="369.376" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="703.172" cy="369.376" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell90" type="cancer" dead="false" >
+  <circle cx="664.015" cy="386.529" r="8.39473" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="664.015" cy="386.529" r="5.04562" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell586" type="cancer" dead="false" >
+  <circle cx="375.486" cy="648.066" r="8.40403" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="375.486" cy="648.066" r="5.04898" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell92" type="cancer" dead="false" >
+  <circle cx="292.851" cy="388.58" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="292.851" cy="388.58" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell93" type="cancer" dead="false" >
+  <circle cx="329.042" cy="402.374" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="329.042" cy="402.374" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell94" type="cancer" dead="false" >
+  <circle cx="322.025" cy="357.475" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="322.025" cy="357.475" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell95" type="cancer" dead="false" >
+  <circle cx="121.296" cy="154.677" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="121.296" cy="154.677" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell616" type="cancer" dead="false" >
+  <circle cx="425.22" cy="562.815" r="8.36592" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="425.22" cy="562.815" r="5.03403" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell97" type="cancer" dead="false" >
+  <circle cx="373.227" cy="339.661" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="373.227" cy="339.661" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell98" type="cancer" dead="false" >
+  <circle cx="422.607" cy="364.929" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="422.607" cy="364.929" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell99" type="cancer" dead="false" >
+  <circle cx="438.632" cy="364.79" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="438.632" cy="364.79" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell100" type="invasive cancer" dead="false" >
+  <circle cx="402.304" cy="196.808" r="8.39618" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="402.304" cy="196.808" r="5.04616" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell101" type="cancer" dead="false" >
+  <circle cx="495.967" cy="408.148" r="8.27885" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="495.967" cy="408.148" r="4.99429" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell102" type="cancer" dead="false" >
+  <circle cx="498.832" cy="387.383" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="498.832" cy="387.383" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell103" type="cancer" dead="false" >
+  <circle cx="514.458" cy="390.151" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="514.458" cy="390.151" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell104" type="cancer" dead="false" >
+  <circle cx="537.422" cy="395.191" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="537.422" cy="395.191" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell105" type="cancer" dead="false" >
+  <circle cx="565.02" cy="386.038" r="8.39752" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="565.02" cy="386.038" r="5.04666" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell106" type="cancer" dead="false" >
+  <circle cx="610.653" cy="337.695" r="8.22925" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="610.653" cy="337.695" r="4.96993" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell107" type="cancer" dead="false" >
+  <circle cx="629.45" cy="368.352" r="7.56839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="629.45" cy="368.352" r="4.59998" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell709" type="invasive cancer" dead="false" >
+  <circle cx="461.975" cy="325.436" r="6.88508" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="461.975" cy="325.436" r="4.20651" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell109" type="invasive cancer" dead="false" >
+  <circle cx="636.806" cy="394.69" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="636.806" cy="394.69" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell658" type="cancer" dead="false" >
+  <circle cx="564.266" cy="60.5197" r="8.09048" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="564.266" cy="60.5197" r="4.90547" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell111" type="cancer" dead="false" >
+  <circle cx="699.873" cy="353.757" r="8.38532" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="699.873" cy="353.757" r="5.04199" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell112" type="cancer" dead="false" >
+  <circle cx="678.257" cy="393.665" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="678.257" cy="393.665" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell113" type="cancer" dead="false" >
+  <circle cx="315.229" cy="411.117" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="315.229" cy="411.117" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell114" type="cancer" dead="false" >
+  <circle cx="329.962" cy="418.085" r="8.41049" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="329.962" cy="418.085" r="5.05108" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell115" type="cancer" dead="false" >
+  <circle cx="194.875" cy="255.087" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="194.875" cy="255.087" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell116" type="cancer" dead="false" >
+  <circle cx="379.127" cy="405.75" r="8.39203" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="379.127" cy="405.75" r="5.0446" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell117" type="cancer" dead="false" >
+  <circle cx="383.04" cy="390.378" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="383.04" cy="390.378" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell118" type="cancer" dead="false" >
+  <circle cx="334.545" cy="346.914" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="334.545" cy="346.914" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell119" type="cancer" dead="false" >
+  <circle cx="437.408" cy="380.768" r="8.41236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="437.408" cy="380.768" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell120" type="cancer" dead="false" >
+  <circle cx="436.507" cy="396.767" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="436.507" cy="396.767" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell121" type="cancer" dead="false" >
+  <circle cx="416.297" cy="260.801" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="416.297" cy="260.801" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell122" type="cancer" dead="false" >
+  <circle cx="470.67" cy="407.099" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="470.67" cy="407.099" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell644" type="cancer" dead="false" >
+  <circle cx="483.879" cy="398.421" r="8.27885" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="483.879" cy="398.421" r="4.99429" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell124" type="cancer" dead="false" >
+  <circle cx="508.347" cy="417.872" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="508.347" cy="417.872" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell125" type="cancer" dead="false" >
+  <circle cx="580.534" cy="388.521" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="580.534" cy="388.521" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell126" type="cancer" dead="false" >
+  <circle cx="598.481" cy="367.603" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="598.481" cy="367.603" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell127" type="cancer" dead="false" >
+  <circle cx="614.482" cy="280.06" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="614.482" cy="280.06" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell128" type="cancer" dead="false" >
+  <circle cx="624.488" cy="268.157" r="8.15353" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.488" cy="268.157" r="4.93122" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell129" type="cancer" dead="false" >
+  <circle cx="618.811" cy="408.79" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="618.811" cy="408.79" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell566" type="cancer" dead="false" >
+  <circle cx="636.385" cy="503.579" r="8.40873" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="636.385" cy="503.579" r="5.05054" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell131" type="cancer" dead="false" >
+  <circle cx="638.985" cy="410.72" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="638.985" cy="410.72" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell132" type="cancer" dead="false" >
+  <circle cx="664.825" cy="402.477" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="664.825" cy="402.477" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell641" type="cancer" dead="false" >
+  <circle cx="625.371" cy="382.539" r="8.29993" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="625.371" cy="382.539" r="5.00433" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell134" type="cancer" dead="false" >
+  <circle cx="728.831" cy="386.107" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="728.831" cy="386.107" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell135" type="cancer" dead="false" >
+  <circle cx="300.977" cy="418.305" r="8.22386" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="300.977" cy="418.305" r="4.96983" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell136" type="cancer" dead="false" >
+  <circle cx="316.954" cy="427.127" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="316.954" cy="427.127" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell137" type="cancer" dead="false" >
+  <circle cx="331.5" cy="433.814" r="8.41198" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="331.5" cy="433.814" r="5.05149" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell138" type="cancer" dead="false" >
+  <circle cx="343.369" cy="409.171" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="343.369" cy="409.171" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell139" type="cancer" dead="false" >
+  <circle cx="307.732" cy="364.753" r="8.0828" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="307.732" cy="364.753" r="4.90078" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell140" type="cancer" dead="false" >
+  <circle cx="366.934" cy="389.249" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="366.934" cy="389.249" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell141" type="cancer" dead="false" >
+  <circle cx="408.583" cy="422.289" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="408.583" cy="422.289" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell142" type="cancer" dead="false" >
+  <circle cx="397.434" cy="383.6" r="8.30618" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="397.434" cy="383.6" r="5.00727" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell143" type="cancer" dead="false" >
+  <circle cx="351.653" cy="340.961" r="8.1609" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="351.653" cy="340.961" r="4.93506" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell144" type="cancer" dead="false" >
+  <circle cx="363.259" cy="351.858" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="363.259" cy="351.858" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell145" type="cancer" dead="false" >
+  <circle cx="477.61" cy="421.478" r="8.35882" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="477.61" cy="421.478" r="5.031" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell146" type="invasive cancer" dead="false" >
+  <circle cx="526.405" cy="420.136" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="526.405" cy="420.136" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell147" type="cancer" dead="false" >
+  <circle cx="578.96" cy="404.588" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="578.96" cy="404.588" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell564" type="cancer" dead="false" >
+  <circle cx="566.641" cy="623.437" r="8.39186" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.641" cy="623.437" r="5.04471" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell149" type="cancer" dead="false" >
+  <circle cx="566.309" cy="430.283" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.309" cy="430.283" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell150" type="cancer" dead="false" >
+  <circle cx="588.312" cy="417.666" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="588.312" cy="417.666" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell151" type="cancer" dead="false" >
+  <circle cx="602.284" cy="383.98" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="602.284" cy="383.98" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell152" type="cancer" dead="false" >
+  <circle cx="611.792" cy="423.144" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="611.792" cy="423.144" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell153" type="cancer" dead="false" >
+  <circle cx="627.693" cy="421.951" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="627.693" cy="421.951" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell154" type="cancer" dead="true" >
+  <circle cx="655.027" cy="433.662" r="1.33065" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="655.027" cy="433.662" r="1.32157" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell155" type="cancer" dead="false" >
+  <circle cx="695.33" cy="416.574" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="695.33" cy="416.574" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell156" type="cancer" dead="false" >
+  <circle cx="815.304" cy="360.492" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="815.304" cy="360.492" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell157" type="cancer" dead="false" >
+  <circle cx="827.512" cy="390.137" r="8.33699" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="827.512" cy="390.137" r="5.02141" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell158" type="cancer" dead="false" >
+  <circle cx="287.138" cy="434.55" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="287.138" cy="434.55" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell159" type="cancer" dead="false" >
+  <circle cx="303.017" cy="434.297" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="303.017" cy="434.297" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell160" type="cancer" dead="false" >
+  <circle cx="318.612" cy="443.281" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="318.612" cy="443.281" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell161" type="cancer" dead="false" >
+  <circle cx="347.37" cy="440.341" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="347.37" cy="440.341" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell162" type="cancer" dead="false" >
+  <circle cx="366.05" cy="444.048" r="8.41211" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="366.05" cy="444.048" r="5.05153" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell163" type="cancer" dead="false" >
+  <circle cx="381.247" cy="449.094" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="381.247" cy="449.094" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell164" type="invasive cancer" dead="false" >
+  <circle cx="317.803" cy="373.193" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="317.803" cy="373.193" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell165" type="cancer" dead="false" >
+  <circle cx="424.446" cy="424.587" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="424.446" cy="424.587" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell166" type="cancer" dead="false" >
+  <circle cx="351.938" cy="314.129" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="351.938" cy="314.129" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell167" type="cancer" dead="false" >
+  <circle cx="361.071" cy="329.023" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="361.071" cy="329.023" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell168" type="cancer" dead="false" >
+  <circle cx="479.555" cy="441.22" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="479.555" cy="441.22" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell169" type="cancer" dead="false" >
+  <circle cx="495.288" cy="444.266" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="495.288" cy="444.266" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell170" type="cancer" dead="false" >
+  <circle cx="593.424" cy="397.474" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="593.424" cy="397.474" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell171" type="cancer" dead="false" >
+  <circle cx="594.812" cy="338.575" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="594.812" cy="338.575" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell172" type="cancer" dead="false" >
+  <circle cx="614.747" cy="393.717" r="8.29993" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="614.747" cy="393.717" r="5.00433" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell173" type="cancer" dead="false" >
+  <circle cx="554.998" cy="441.605" r="8.403" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="554.998" cy="441.605" r="5.04863" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell174" type="cancer" dead="false" >
+  <circle cx="648.29" cy="423.663" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="648.29" cy="423.663" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell175" type="cancer" dead="false" >
+  <circle cx="592.47" cy="449.56" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="592.47" cy="449.56" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell176" type="cancer" dead="false" >
+  <circle cx="721.73" cy="400.472" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="721.73" cy="400.472" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell177" type="cancer" dead="false" >
+  <circle cx="639.455" cy="445.668" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="639.455" cy="445.668" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell178" type="cancer" dead="false" >
+  <circle cx="655.401" cy="442.994" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="655.401" cy="442.994" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell179" type="cancer" dead="false" >
+  <circle cx="670.053" cy="436.335" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="670.053" cy="436.335" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell180" type="cancer" dead="false" >
+  <circle cx="683.869" cy="441.486" r="7.09737" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="683.869" cy="441.486" r="4.31839" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell181" type="cancer" dead="false" >
+  <circle cx="77.2983" cy="397.753" r="8.13008" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="77.2983" cy="397.753" r="4.91894" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell182" type="cancer" dead="false" >
+  <circle cx="303.985" cy="449.948" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="303.985" cy="449.948" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell183" type="cancer" dead="false" >
+  <circle cx="334.295" cy="449.182" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="334.295" cy="449.182" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell184" type="cancer" dead="false" >
+  <circle cx="354.184" cy="454.777" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="354.184" cy="454.777" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell185" type="cancer" dead="false" >
+  <circle cx="384.582" cy="464.717" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="384.582" cy="464.717" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell186" type="cancer" dead="false" >
+  <circle cx="397.112" cy="450.988" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="397.112" cy="450.988" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell187" type="cancer" dead="false" >
+  <circle cx="406.785" cy="438.204" r="8.41235" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="406.785" cy="438.204" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell188" type="cancer" dead="false" >
+  <circle cx="393.892" cy="428.683" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="393.892" cy="428.683" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell189" type="cancer" dead="false" >
+  <circle cx="408.105" cy="371.785" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="408.105" cy="371.785" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell190" type="cancer" dead="false" >
+  <circle cx="384.961" cy="350.479" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="384.961" cy="350.479" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell191" type="cancer" dead="false" >
+  <circle cx="449.064" cy="439.217" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="449.064" cy="439.217" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell192" type="cancer" dead="false" >
+  <circle cx="495.783" cy="460.286" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="495.783" cy="460.286" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell193" type="cancer" dead="false" >
+  <circle cx="519.034" cy="460.344" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="519.034" cy="460.344" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell194" type="cancer" dead="false" >
+  <circle cx="608.647" cy="309.901" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="608.647" cy="309.901" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell195" type="cancer" dead="false" >
+  <circle cx="550.363" cy="456.921" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="550.363" cy="456.921" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell196" type="cancer" dead="false" >
+  <circle cx="576.853" cy="446.32" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="576.853" cy="446.32" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell591" type="cancer" dead="false" >
+  <circle cx="696.608" cy="557.33" r="8.40215" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="696.608" cy="557.33" r="5.04833" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell198" type="cancer" dead="false" >
+  <circle cx="623.486" cy="448.193" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="623.486" cy="448.193" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell199" type="cancer" dead="false" >
+  <circle cx="633.391" cy="460.557" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="633.391" cy="460.557" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell200" type="cancer" dead="false" >
+  <circle cx="649.374" cy="458.023" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="649.374" cy="458.023" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell201" type="cancer" dead="false" >
+  <circle cx="869.468" cy="358.614" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="869.468" cy="358.614" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell202" type="cancer" dead="false" >
+  <circle cx="715.996" cy="437.748" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="715.996" cy="437.748" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell203" type="cancer" dead="false" >
+  <circle cx="731.772" cy="434.842" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="731.772" cy="434.842" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell204" type="cancer" dead="false" >
+  <circle cx="252.513" cy="459.529" r="6.62915" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="252.513" cy="459.529" r="4.03522" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell205" type="cancer" dead="false" >
+  <circle cx="281.71" cy="455.508" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="281.71" cy="455.508" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell206" type="cancer" dead="false" >
+  <circle cx="340.903" cy="463.714" r="8.40673" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="340.903" cy="463.714" r="5.04992" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell207" type="cancer" dead="false" >
+  <circle cx="333.986" cy="503.251" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="333.986" cy="503.251" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell208" type="cancer" dead="false" >
+  <circle cx="350.603" cy="488.722" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="350.603" cy="488.722" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell209" type="cancer" dead="false" >
+  <circle cx="308.172" cy="464.853" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="308.172" cy="464.853" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell210" type="cancer" dead="false" >
+  <circle cx="334.845" cy="487.206" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="334.845" cy="487.206" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell211" type="cancer" dead="false" >
+  <circle cx="438.63" cy="478.546" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="438.63" cy="478.546" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell212" type="cancer" dead="false" >
+  <circle cx="420.504" cy="456.432" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="420.504" cy="456.432" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell213" type="cancer" dead="false" >
+  <circle cx="433.082" cy="438.084" r="8.41061" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="433.082" cy="438.084" r="5.05111" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell623" type="cancer" dead="false" >
+  <circle cx="551.19" cy="368.822" r="8.35404" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="551.19" cy="368.822" r="5.02894" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell215" type="cancer" dead="false" >
+  <circle cx="466.831" cy="465.352" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="466.831" cy="465.352" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell216" type="cancer" dead="false" >
+  <circle cx="510.796" cy="474.082" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="510.796" cy="474.082" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell217" type="cancer" dead="false" >
+  <circle cx="535.006" cy="461.374" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="535.006" cy="461.374" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell218" type="cancer" dead="false" >
+  <circle cx="602.665" cy="410.244" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="602.665" cy="410.244" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell219" type="cancer" dead="false" >
+  <circle cx="566.276" cy="458.354" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.276" cy="458.354" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell220" type="cancer" dead="false" >
+  <circle cx="581.905" cy="461.592" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="581.905" cy="461.592" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell221" type="cancer" dead="false" >
+  <circle cx="607.697" cy="454.057" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="607.697" cy="454.057" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell222" type="cancer" dead="false" >
+  <circle cx="619.026" cy="466.814" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="619.026" cy="466.814" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell223" type="cancer" dead="false" >
+  <circle cx="643.223" cy="472.822" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="643.223" cy="472.822" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell224" type="cancer" dead="false" >
+  <circle cx="658.743" cy="470.894" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="658.743" cy="470.894" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell225" type="cancer" dead="false" >
+  <circle cx="754.36" cy="443.566" r="8.34511" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="754.36" cy="443.566" r="5.02502" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell226" type="cancer" dead="false" >
+  <circle cx="703.527" cy="472.06" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="703.527" cy="472.06" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell227" type="cancer" dead="false" >
+  <circle cx="715.725" cy="461.657" r="8.40537" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="715.725" cy="461.657" r="5.04944" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell228" type="cancer" dead="false" >
+  <circle cx="275.791" cy="480.038" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="275.791" cy="480.038" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell229" type="cancer" dead="false" >
+  <circle cx="289.893" cy="486.622" r="8.41112" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="289.893" cy="486.622" r="5.05126" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell685" type="cancer" dead="false" >
+  <circle cx="552.431" cy="639.797" r="7.9229" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="552.431" cy="639.797" r="4.80599" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell231" type="cancer" dead="false" >
+  <circle cx="304.948" cy="509.162" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="304.948" cy="509.162" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell232" type="cancer" dead="false" >
+  <circle cx="374.898" cy="493.239" r="8.40378" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="374.898" cy="493.239" r="5.0489" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell233" type="cancer" dead="false" >
+  <circle cx="384.847" cy="480.732" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="384.847" cy="480.732" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell234" type="cancer" dead="false" >
+  <circle cx="415.49" cy="471.716" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="415.49" cy="471.716" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell235" type="cancer" dead="false" >
+  <circle cx="400.408" cy="466.586" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="400.408" cy="466.586" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell236" type="cancer" dead="false" >
+  <circle cx="442.649" cy="494.054" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="442.649" cy="494.054" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell237" type="cancer" dead="false" >
+  <circle cx="445.793" cy="415.503" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="445.793" cy="415.503" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell238" type="cancer" dead="false" >
+  <circle cx="483.741" cy="494.438" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="483.741" cy="494.438" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell239" type="cancer" dead="false" >
+  <circle cx="468.085" cy="498.8" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="468.085" cy="498.8" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell240" type="cancer" dead="false" >
+  <circle cx="571.252" cy="473.628" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="571.252" cy="473.628" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell241" type="cancer" dead="false" >
+  <circle cx="539.866" cy="494.868" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="539.866" cy="494.868" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell242" type="cancer" dead="false" >
+  <circle cx="567.889" cy="489.381" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="567.889" cy="489.381" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell243" type="invasive cancer" dead="false" >
+  <circle cx="604.92" cy="467.408" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="604.92" cy="467.408" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell244" type="cancer" dead="false" >
+  <circle cx="597.911" cy="488.309" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="597.911" cy="488.309" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell245" type="cancer" dead="false" >
+  <circle cx="628.755" cy="478.743" r="8.35236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="628.755" cy="478.743" r="5.02821" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell246" type="cancer" dead="false" >
+  <circle cx="680.726" cy="496.434" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="680.726" cy="496.434" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell247" type="cancer" dead="false" >
+  <circle cx="641.629" cy="488.572" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="641.629" cy="488.572" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell248" type="cancer" dead="false" >
+  <circle cx="657.948" cy="486.716" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="657.948" cy="486.716" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell249" type="cancer" dead="false" >
+  <circle cx="673.486" cy="467.792" r="7.67987" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="673.486" cy="467.792" r="4.66617" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell250" type="cancer" dead="false" >
+  <circle cx="691.597" cy="483.508" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="691.597" cy="483.508" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell251" type="cancer" dead="false" >
+  <circle cx="262.733" cy="488.796" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="262.733" cy="488.796" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell252" type="cancer" dead="false" >
+  <circle cx="279.651" cy="521.057" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="279.651" cy="521.057" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell253" type="cancer" dead="false" >
+  <circle cx="320.526" cy="510.195" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="320.526" cy="510.195" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell254" type="cancer" dead="false" >
+  <circle cx="356.371" cy="519.519" r="8.41002" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="356.371" cy="519.519" r="5.05093" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell255" type="cancer" dead="false" >
+  <circle cx="367.528" cy="507.397" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="367.528" cy="507.397" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell256" type="cancer" dead="false" >
+  <circle cx="255.802" cy="502.903" r="8.31766" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="255.802" cy="502.903" r="5.0126" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell257" type="cancer" dead="false" >
+  <circle cx="397.226" cy="501.646" r="7.70049" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="397.226" cy="501.646" r="4.67828" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell258" type="cancer" dead="false" >
+  <circle cx="412.274" cy="504.737" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="412.274" cy="504.737" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell259" type="cancer" dead="false" >
+  <circle cx="303.467" cy="479.322" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="303.467" cy="479.322" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell260" type="cancer" dead="false" >
+  <circle cx="458.437" cy="479.011" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="458.437" cy="479.011" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell626" type="cancer" dead="false" >
+  <circle cx="343.569" cy="569.538" r="8.34845" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="343.569" cy="569.538" r="5.02657" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell262" type="cancer" dead="false" >
+  <circle cx="487.95" cy="509.897" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="487.95" cy="509.897" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell263" type="cancer" dead="false" >
+  <circle cx="610.694" cy="579.081" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="610.694" cy="579.081" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell264" type="cancer" dead="false" >
+  <circle cx="518.684" cy="497.836" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="518.684" cy="497.836" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell265" type="cancer" dead="false" >
+  <circle cx="552.598" cy="504.54" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="552.598" cy="504.54" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell266" type="cancer" dead="false" >
+  <circle cx="595.012" cy="504.201" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="595.012" cy="504.201" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell267" type="cancer" dead="false" >
+  <circle cx="579.063" cy="503.82" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="579.063" cy="503.82" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell268" type="cancer" dead="false" >
+  <circle cx="607.074" cy="514.815" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="607.074" cy="514.815" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell269" type="cancer" dead="false" >
+  <circle cx="613.018" cy="482.514" r="8.41002" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="613.018" cy="482.514" r="5.05093" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell270" type="cancer" dead="false" >
+  <circle cx="634.531" cy="519.155" r="8.40873" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="634.531" cy="519.155" r="5.05054" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell271" type="cancer" dead="false" >
+  <circle cx="667.02" cy="504.119" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="667.02" cy="504.119" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell272" type="cancer" dead="false" >
+  <circle cx="922.306" cy="532.365" r="8.35236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="922.306" cy="532.365" r="5.02821" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell273" type="cancer" dead="false" >
+  <circle cx="696.064" cy="498.932" r="8.40067" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="696.064" cy="498.932" r="5.04797" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell274" type="cancer" dead="false" >
+  <circle cx="733.565" cy="484.783" r="8.38071" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="733.565" cy="484.783" r="5.04061" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell713" type="cancer" dead="false" >
+  <circle cx="353.571" cy="368.096" r="6.83713" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="353.571" cy="368.096" r="4.12773" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell276" type="cancer" dead="false" >
+  <circle cx="275.882" cy="505.392" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="275.882" cy="505.392" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell277" type="cancer" dead="false" >
+  <circle cx="327.908" cy="524.207" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="327.908" cy="524.207" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell278" type="cancer" dead="false" >
+  <circle cx="237.458" cy="522.341" r="8.24914" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="237.458" cy="522.341" r="4.97981" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell279" type="cancer" dead="false" >
+  <circle cx="386.232" cy="521.29" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="386.232" cy="521.29" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell280" type="cancer" dead="false" >
+  <circle cx="401.331" cy="516.382" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="401.331" cy="516.382" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell281" type="cancer" dead="false" >
+  <circle cx="414.597" cy="524.38" r="7.95045" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="414.597" cy="524.38" r="4.82139" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell282" type="cancer" dead="false" >
+  <circle cx="425.663" cy="513.556" r="8.41055" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="425.663" cy="513.556" r="5.05109" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell283" type="cancer" dead="false" >
+  <circle cx="457.997" cy="520.008" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="457.997" cy="520.008" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell284" type="cancer" dead="false" >
+  <circle cx="464.197" cy="545.154" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="464.197" cy="545.154" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell285" type="cancer" dead="false" >
+  <circle cx="518.88" cy="536.687" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="518.88" cy="536.687" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell286" type="cancer" dead="false" >
+  <circle cx="610.42" cy="561.183" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="610.42" cy="561.183" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell287" type="cancer" dead="false" >
+  <circle cx="539.044" cy="526.839" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="539.044" cy="526.839" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell288" type="cancer" dead="false" >
+  <circle cx="537.895" cy="510.84" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="537.895" cy="510.84" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell289" type="cancer" dead="false" >
+  <circle cx="553.699" cy="520.475" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="553.699" cy="520.475" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell290" type="cancer" dead="false" >
+  <circle cx="577.568" cy="519.781" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="577.568" cy="519.781" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell291" type="cancer" dead="false" >
+  <circle cx="605.33" cy="530.774" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="605.33" cy="530.774" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell292" type="cancer" dead="false" >
+  <circle cx="619.881" cy="524.907" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="619.881" cy="524.907" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell293" type="cancer" dead="false" >
+  <circle cx="706.947" cy="545.472" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="706.947" cy="545.472" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell294" type="cancer" dead="false" >
+  <circle cx="651.671" cy="501.146" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="651.671" cy="501.146" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell295" type="cancer" dead="false" >
+  <circle cx="669.377" cy="519.836" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="669.377" cy="519.836" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell296" type="cancer" dead="false" >
+  <circle cx="685.354" cy="519.472" r="8.41229" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="685.354" cy="519.472" r="5.05157" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell297" type="cancer" dead="false" >
+  <circle cx="718.524" cy="528.775" r="8.18833" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="718.524" cy="528.775" r="4.94921" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell298" type="cancer" dead="false" >
+  <circle cx="267.449" cy="557.895" r="8.41112" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="267.449" cy="557.895" r="5.05126" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell299" type="cancer" dead="false" >
+  <circle cx="297.531" cy="521.538" r="6.95901" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="297.531" cy="521.538" r="4.21341" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell300" type="cancer" dead="false" >
+  <circle cx="311.976" cy="523.18" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="311.976" cy="523.18" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell301" type="cancer" dead="false" >
+  <circle cx="331.989" cy="559.391" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="331.989" cy="559.391" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell302" type="cancer" dead="false" >
+  <circle cx="378.055" cy="535.676" r="8.14594" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="378.055" cy="535.676" r="4.92726" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell689" type="cancer" dead="false" >
+  <circle cx="574.902" cy="595.91" r="7.84465" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="574.902" cy="595.91" r="4.76227" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell304" type="cancer" dead="false" >
+  <circle cx="399.439" cy="550.714" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="399.439" cy="550.714" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell305" type="cancer" dead="false" >
+  <circle cx="354.332" cy="580.679" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="354.332" cy="580.679" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell306" type="cancer" dead="false" >
+  <circle cx="436.979" cy="530.1" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="436.979" cy="530.1" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell307" type="cancer" dead="false" >
+  <circle cx="453.184" cy="556.314" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="453.184" cy="556.314" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell308" type="cancer" dead="false" >
+  <circle cx="470.219" cy="530.436" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="470.219" cy="530.436" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell309" type="cancer" dead="false" >
+  <circle cx="480.203" cy="546.214" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="480.203" cy="546.214" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell310" type="cancer" dead="false" >
+  <circle cx="568.888" cy="581.929" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="568.888" cy="581.929" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell311" type="cancer" dead="false" >
+  <circle cx="578.682" cy="541.941" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="578.682" cy="541.941" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell312" type="cancer" dead="false" >
+  <circle cx="617.669" cy="600.88" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="617.669" cy="600.88" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell313" type="cancer" dead="false" >
+  <circle cx="564.989" cy="550.261" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="564.989" cy="550.261" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell314" type="cancer" dead="false" >
+  <circle cx="589.543" cy="530.275" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="589.543" cy="530.275" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell315" type="cancer" dead="false" >
+  <circle cx="624.323" cy="553.281" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.323" cy="553.281" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell316" type="invasive cancer" dead="true" >
+  <circle cx="622.394" cy="539.193" r="3.27739" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="622.394" cy="539.193" r="2.58717" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell614" type="cancer" dead="false" >
+  <circle cx="535.379" cy="368.173" r="8.36849" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="535.379" cy="368.173" r="5.03512" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell318" type="cancer" dead="false" >
+  <circle cx="656.721" cy="538.512" r="8.01277" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="656.721" cy="538.512" r="4.85584" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell319" type="cancer" dead="false" >
+  <circle cx="702.907" cy="530.1" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="702.907" cy="530.1" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell650" type="cancer" dead="false" >
+  <circle cx="639.524" cy="264.467" r="8.23948" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="639.524" cy="264.467" r="4.97503" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell321" type="cancer" dead="false" >
+  <circle cx="728.313" cy="540.475" r="8.09075" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="728.313" cy="540.475" r="4.89909" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell322" type="cancer" dead="false" >
+  <circle cx="294.62" cy="572.488" r="8.41194" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="294.62" cy="572.488" r="5.05148" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell569" type="cancer" dead="false" >
+  <circle cx="520.706" cy="641.093" r="8.40662" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="520.706" cy="641.093" r="5.04993" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell324" type="cancer" dead="false" >
+  <circle cx="320.404" cy="549.008" r="8.39913" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="320.404" cy="549.008" r="5.04725" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell325" type="cancer" dead="false" >
+  <circle cx="302.565" cy="558.745" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="302.565" cy="558.745" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell326" type="cancer" dead="false" >
+  <circle cx="383.452" cy="550.499" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="383.452" cy="550.499" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell327" type="cancer" dead="false" >
+  <circle cx="367.71" cy="547.742" r="8.41236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="367.71" cy="547.742" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell328" type="cancer" dead="false" >
+  <circle cx="369.735" cy="577.571" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="369.735" cy="577.571" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell688" type="cancer" dead="false" >
+  <circle cx="415.21" cy="317.183" r="7.87851" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="415.21" cy="317.183" r="4.78096" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell330" type="cancer" dead="false" >
+  <circle cx="442.659" cy="567.447" r="8.41006" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="442.659" cy="567.447" r="5.05097" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell331" type="cancer" dead="false" >
+  <circle cx="431.586" cy="575.407" r="6.73287" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="431.586" cy="575.407" r="4.05039" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell332" type="invasive cancer" dead="false" >
+  <circle cx="462.694" cy="598.964" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="462.694" cy="598.964" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell333" type="cancer" dead="false" >
+  <circle cx="502.302" cy="549.106" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="502.302" cy="549.106" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell334" type="cancer" dead="false" >
+  <circle cx="564.89" cy="566.396" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="564.89" cy="566.396" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell600" type="cancer" dead="false" >
+  <circle cx="576.266" cy="611.046" r="8.39186" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="576.266" cy="611.046" r="5.04471" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell336" type="cancer" dead="false" >
+  <circle cx="603.708" cy="593.32" r="8.41049" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="603.708" cy="593.32" r="5.05108" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell337" type="cancer" dead="false" >
+  <circle cx="589.612" cy="553.646" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="589.612" cy="553.646" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell672" type="cancer" dead="false" >
+  <circle cx="736.177" cy="553.549" r="8.09075" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="736.177" cy="553.549" r="4.89909" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell339" type="cancer" dead="false" >
+  <circle cx="647.796" cy="550.688" r="8.00101" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="647.796" cy="550.688" r="4.84939" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell340" type="cancer" dead="false" >
+  <circle cx="652.904" cy="564.777" r="7.56839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="652.904" cy="564.777" r="4.59998" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell696" type="cancer" dead="false" >
+  <circle cx="676.321" cy="482.057" r="7.67987" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="676.321" cy="482.057" r="4.66617" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell342" type="cancer" dead="false" >
+  <circle cx="685.625" cy="545.825" r="7.72056" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="685.625" cy="545.825" r="4.69003" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell343" type="cancer" dead="false" >
+  <circle cx="702.287" cy="572.224" r="8.40215" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="702.287" cy="572.224" r="5.04833" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell344" type="cancer" dead="false" >
+  <circle cx="720.435" cy="554.009" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="720.435" cy="554.009" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell345" type="cancer" dead="false" >
+  <circle cx="292.768" cy="588.305" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="292.768" cy="588.305" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell575" type="cancer" dead="false" >
+  <circle cx="322.446" cy="459.036" r="8.40673" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="322.446" cy="459.036" r="5.04992" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell347" type="cancer" dead="false" >
+  <circle cx="258.808" cy="591.083" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="258.808" cy="591.083" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell692" type="cancer" dead="false" >
+  <circle cx="377" cy="302.7" r="7.75912" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="377" cy="302.7" r="4.71248" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell349" type="cancer" dead="false" >
+  <circle cx="373.016" cy="562.313" r="8.10448" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="373.016" cy="562.313" r="4.90539" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell350" type="cancer" dead="false" >
+  <circle cx="278.399" cy="686.977" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="278.399" cy="686.977" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell351" type="cancer" dead="false" >
+  <circle cx="317.162" cy="564.608" r="8.36592" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="317.162" cy="564.608" r="5.03403" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell352" type="cancer" dead="false" >
+  <circle cx="425.447" cy="598.483" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="425.447" cy="598.483" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell596" type="cancer" dead="false" >
+  <circle cx="595.821" cy="222.926" r="8.39752" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="595.821" cy="222.926" r="5.04666" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell354" type="cancer" dead="false" >
+  <circle cx="362.725" cy="705.295" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="362.725" cy="705.295" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell355" type="cancer" dead="false" >
+  <circle cx="493.342" cy="562.392" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="493.342" cy="562.392" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell356" type="cancer" dead="false" >
+  <circle cx="509.328" cy="563.507" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="509.328" cy="563.507" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell357" type="cancer" dead="false" >
+  <circle cx="525.352" cy="563.375" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="525.352" cy="563.375" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell358" type="cancer" dead="false" >
+  <circle cx="550.43" cy="573.333" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="550.43" cy="573.333" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell359" type="cancer" dead="false" >
+  <circle cx="559.835" cy="595.687" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="559.835" cy="595.687" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell360" type="cancer" dead="false" >
+  <circle cx="603.967" cy="546.614" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="603.967" cy="546.614" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell681" type="cancer" dead="false" >
+  <circle cx="361.737" cy="533.753" r="7.843" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="361.737" cy="533.753" r="4.77443" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell362" type="cancer" dead="false" >
+  <circle cx="637.613" cy="561.967" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="637.613" cy="561.967" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell363" type="cancer" dead="false" >
+  <circle cx="637.313" cy="577.616" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="637.313" cy="577.616" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell364" type="cancer" dead="false" >
+  <circle cx="665.954" cy="575.322" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="665.954" cy="575.322" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell365" type="cancer" dead="false" >
+  <circle cx="686.268" cy="572.585" r="8.40537" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="686.268" cy="572.585" r="5.04944" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell625" type="cancer" dead="false" >
+  <circle cx="806.587" cy="509.13" r="8.35236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="806.587" cy="509.13" r="5.02821" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell367" type="cancer" dead="false" >
+  <circle cx="285.223" cy="602.393" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="285.223" cy="602.393" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell368" type="cancer" dead="false" >
+  <circle cx="320.239" cy="589.004" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="320.239" cy="589.004" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell369" type="cancer" dead="false" >
+  <circle cx="335.753" cy="592.2" r="8.41194" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="335.753" cy="592.2" r="5.05148" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell370" type="cancer" dead="false" >
+  <circle cx="351.218" cy="596.055" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="351.218" cy="596.055" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell371" type="cancer" dead="false" >
+  <circle cx="381.808" cy="603.872" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="381.808" cy="603.872" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell372" type="cancer" dead="false" >
+  <circle cx="400.478" cy="591.934" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="400.478" cy="591.934" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell373" type="cancer" dead="false" >
+  <circle cx="366.5" cy="600.062" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="366.5" cy="600.062" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell374" type="cancer" dead="false" >
+  <circle cx="378.322" cy="702.425" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="378.322" cy="702.425" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell375" type="cancer" dead="false" >
+  <circle cx="408.9" cy="642.294" r="8.40895" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="408.9" cy="642.294" r="5.05061" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell376" type="cancer" dead="false" >
+  <circle cx="473.222" cy="607.444" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="473.222" cy="607.444" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell377" type="cancer" dead="false" >
+  <circle cx="480.261" cy="660.966" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="480.261" cy="660.966" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell378" type="cancer" dead="false" >
+  <circle cx="500.37" cy="576.793" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="500.37" cy="576.793" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell379" type="cancer" dead="false" >
+  <circle cx="535.882" cy="601.103" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="535.882" cy="601.103" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell380" type="cancer" dead="false" >
+  <circle cx="522.424" cy="609.716" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="522.424" cy="609.716" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell381" type="cancer" dead="false" >
+  <circle cx="545.732" cy="588.587" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="545.732" cy="588.587" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell382" type="cancer" dead="false" >
+  <circle cx="591.72" cy="582.526" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="591.72" cy="582.526" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell383" type="cancer" dead="false" >
+  <circle cx="589.256" cy="597.727" r="7.84465" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="589.256" cy="597.727" r="4.76227" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell384" type="cancer" dead="false" >
+  <circle cx="623.665" cy="569.814" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="623.665" cy="569.814" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell385" type="cancer" dead="false" >
+  <circle cx="624.659" cy="586.624" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.659" cy="586.624" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell386" type="cancer" dead="false" >
+  <circle cx="673.019" cy="619.476" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="673.019" cy="619.476" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell387" type="cancer" dead="false" >
+  <circle cx="661.839" cy="590.437" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="661.839" cy="590.437" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell388" type="cancer" dead="false" >
+  <circle cx="677.667" cy="586.199" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="677.667" cy="586.199" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell389" type="cancer" dead="false" >
+  <circle cx="309.326" cy="600.872" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="309.326" cy="600.872" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell390" type="cancer" dead="false" >
+  <circle cx="324.971" cy="604.202" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="324.971" cy="604.202" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell391" type="cancer" dead="false" >
+  <circle cx="340.51" cy="607.578" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="340.51" cy="607.578" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell392" type="cancer" dead="false" >
+  <circle cx="370.849" cy="615.508" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="370.849" cy="615.508" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell691" type="cancer" dead="false" >
+  <circle cx="622.411" cy="620.472" r="7.75912" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="622.411" cy="620.472" r="4.71248" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell394" type="cancer" dead="true" >
+  <circle cx="412.033" cy="602.111" r="1.92875" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="412.033" cy="602.111" r="1.8429" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell395" type="cancer" dead="false" >
+  <circle cx="178.451" cy="867.428" r="8.40215" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="178.451" cy="867.428" r="5.04833" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell396" type="cancer" dead="false" >
+  <circle cx="376.245" cy="664.078" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="376.245" cy="664.078" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell629" type="cancer" dead="false" >
+  <circle cx="476.954" cy="256.833" r="8.34317" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="476.954" cy="256.833" r="5.02416" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell398" type="cancer" dead="false" >
+  <circle cx="457.634" cy="613.077" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="457.634" cy="613.077" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell399" type="cancer" dead="false" >
+  <circle cx="461.866" cy="643.187" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="461.866" cy="643.187" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell400" type="cancer" dead="false" >
+  <circle cx="513.352" cy="586.185" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="513.352" cy="586.185" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell401" type="cancer" dead="false" >
+  <circle cx="536.607" cy="617.071" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="536.607" cy="617.071" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell402" type="cancer" dead="false" >
+  <circle cx="550.122" cy="608.417" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="550.122" cy="608.417" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell403" type="invasive cancer" dead="false" >
+  <circle cx="642.961" cy="683.327" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="642.961" cy="683.327" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell587" type="cancer" dead="true" >
+  <circle cx="362.045" cy="499.234" r="1.58541" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="362.045" cy="499.234" r="1.5575" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell405" type="cancer" dead="false" >
+  <circle cx="722.412" cy="689.733" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="722.412" cy="689.733" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell406" type="cancer" dead="false" >
+  <circle cx="633.619" cy="599.945" r="8.40494" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="633.619" cy="599.945" r="5.04929" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell407" type="cancer" dead="false" >
+  <circle cx="688.291" cy="624.156" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="688.291" cy="624.156" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell618" type="cancer" dead="false" >
+  <circle cx="478.798" cy="361.977" r="8.36458" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="478.798" cy="361.977" r="5.03347" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell409" type="cancer" dead="true" >
+  <circle cx="696.483" cy="606.87" r="2.17771" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="696.483" cy="606.87" r="2.0201" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell410" type="cancer" dead="false" >
+  <circle cx="314.305" cy="616.142" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="314.305" cy="616.142" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell411" type="cancer" dead="false" >
+  <circle cx="329.972" cy="619.4" r="8.38823" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="329.972" cy="619.4" r="5.04313" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell412" type="cancer" dead="false" >
+  <circle cx="264.19" cy="706.752" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="264.19" cy="706.752" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell413" type="cancer" dead="false" >
+  <circle cx="386.494" cy="619.196" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="386.494" cy="619.196" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell414" type="cancer" dead="false" >
+  <circle cx="397.11" cy="607.415" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="397.11" cy="607.415" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell415" type="cancer" dead="false" >
+  <circle cx="347.535" cy="702.271" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="347.535" cy="702.271" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell416" type="cancer" dead="false" >
+  <circle cx="330.234" cy="674.151" r="7.51976" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="330.234" cy="674.151" r="4.57072" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell417" type="cancer" dead="false" >
+  <circle cx="442.323" cy="611.24" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="442.323" cy="611.24" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell418" type="cancer" dead="false" >
+  <circle cx="463.301" cy="627.352" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="463.301" cy="627.352" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell419" type="cancer" dead="false" >
+  <circle cx="467.836" cy="688.986" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="467.836" cy="688.986" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell420" type="cancer" dead="false" >
+  <circle cx="508.705" cy="601.515" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="508.705" cy="601.515" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell421" type="cancer" dead="true" >
+  <circle cx="533.188" cy="632.173" r="2.04991" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="533.188" cy="632.173" r="1.93256" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell422" type="cancer" dead="false" >
+  <circle cx="550.752" cy="624.401" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="550.752" cy="624.401" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell423" type="cancer" dead="false" >
+  <circle cx="653.068" cy="703.403" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="653.068" cy="703.403" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell595" type="cancer" dead="false" >
+  <circle cx="658.956" cy="355.273" r="8.39777" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="658.956" cy="355.273" r="5.04685" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell425" type="cancer" dead="false" >
+  <circle cx="592.033" cy="612.676" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="592.033" cy="612.676" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell426" type="cancer" dead="false" >
+  <circle cx="648.589" cy="647.61" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="648.589" cy="647.61" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell427" type="cancer" dead="false" >
+  <circle cx="636.036" cy="615.075" r="7.75912" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="636.036" cy="615.075" r="4.71248" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell428" type="cancer" dead="false" >
+  <circle cx="650.612" cy="619.454" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="650.612" cy="619.454" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell429" type="cancer" dead="false" >
+  <circle cx="703.187" cy="619.049" r="8.18833" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="703.187" cy="619.049" r="4.94921" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell598" type="cancer" dead="false" >
+  <circle cx="448.017" cy="311.161" r="8.39618" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="448.017" cy="311.161" r="5.04616" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell431" type="cancer" dead="false" >
+  <circle cx="341.342" cy="652.019" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="341.342" cy="652.019" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell432" type="cancer" dead="true" >
+  <circle cx="369.57" cy="634.404" r="1.45214" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="369.57" cy="634.404" r="1.43612" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell433" type="cancer" dead="false" >
+  <circle cx="399.506" cy="629.01" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="399.506" cy="629.01" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell434" type="cancer" dead="false" >
+  <circle cx="409.827" cy="616.344" r="8.4097" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="409.827" cy="616.344" r="5.05084" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell435" type="cancer" dead="false" >
+  <circle cx="405.649" cy="658.016" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="405.649" cy="658.016" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell436" type="cancer" dead="false" >
+  <circle cx="431.434" cy="621.982" r="8.36032" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="431.434" cy="621.982" r="5.03165" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell437" type="cancer" dead="false" >
+  <circle cx="447.256" cy="626.221" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="447.256" cy="626.221" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell438" type="cancer" dead="false" >
+  <circle cx="465.817" cy="658.545" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="465.817" cy="658.545" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell439" type="cancer" dead="false" >
+  <circle cx="450.804" cy="657.077" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="450.804" cy="657.077" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell440" type="cancer" dead="false" >
+  <circle cx="541.806" cy="668.043" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="541.806" cy="668.043" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell441" type="cancer" dead="false" >
+  <circle cx="547.069" cy="683.295" r="8.40662" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="547.069" cy="683.295" r="5.04993" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell442" type="cancer" dead="false" >
+  <circle cx="567.284" cy="638.686" r="7.9229" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="567.284" cy="638.686" r="4.80599" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell443" type="cancer" dead="false" >
+  <circle cx="582.669" cy="625.678" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="582.669" cy="625.678" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell444" type="cancer" dead="false" >
+  <circle cx="611.546" cy="636.576" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="611.546" cy="636.576" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell445" type="cancer" dead="false" >
+  <circle cx="672.227" cy="664.241" r="8.41227" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="672.227" cy="664.241" r="5.05157" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell622" type="cancer" dead="false" >
+  <circle cx="493.397" cy="423.721" r="8.35882" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="493.397" cy="423.721" r="5.031" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell447" type="cancer" dead="false" >
+  <circle cx="664.614" cy="646.062" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="664.614" cy="646.062" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell448" type="cancer" dead="false" >
+  <circle cx="676.648" cy="635.146" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="676.648" cy="635.146" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell449" type="cancer" dead="false" >
+  <circle cx="346.058" cy="636.933" r="8.20689" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="346.058" cy="636.933" r="4.95867" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell450" type="invasive cancer" dead="false" >
+  <circle cx="340.193" cy="683.538" r="8.16788" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="340.193" cy="683.538" r="4.93873" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell451" type="cancer" dead="false" >
+  <circle cx="384.315" cy="634.771" r="8.40403" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="384.315" cy="634.771" r="5.04898" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell452" type="cancer" dead="false" >
+  <circle cx="391.136" cy="661.675" r="7.51976" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="391.136" cy="661.675" r="4.57072" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell453" type="cancer" dead="false" >
+  <circle cx="417.892" cy="629.462" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="417.892" cy="629.462" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell454" type="cancer" dead="false" >
+  <circle cx="445.913" cy="642.034" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="445.913" cy="642.034" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell592" type="cancer" dead="false" >
+  <circle cx="194.433" cy="866.599" r="8.40215" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="194.433" cy="866.599" r="5.04833" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell456" type="cancer" dead="false" >
+  <circle cx="483.882" cy="631.021" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="483.882" cy="631.021" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell457" type="invasive cancer" dead="false" >
+  <circle cx="500.523" cy="653.247" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="500.523" cy="653.247" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell458" type="cancer" dead="false" >
+  <circle cx="516.636" cy="684.065" r="8.21783" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="516.636" cy="684.065" r="4.96434" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell459" type="cancer" dead="false" >
+  <circle cx="527.202" cy="667.419" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="527.202" cy="667.419" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell460" type="cancer" dead="false" >
+  <circle cx="566.852" cy="659.147" r="8.40898" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="566.852" cy="659.147" r="5.05063" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell704" type="cancer" dead="false" >
+  <circle cx="758.668" cy="467.74" r="7.28688" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="758.668" cy="467.74" r="4.437" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell588" type="cancer" dead="false" >
+  <circle cx="707.064" cy="487.423" r="8.40067" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="707.064" cy="487.423" r="5.04797" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell463" type="cancer" dead="false" >
+  <circle cx="624.636" cy="649.957" r="8.41016" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.636" cy="649.957" r="5.05098" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell464" type="cancer" dead="false" >
+  <circle cx="656.448" cy="661.535" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="656.448" cy="661.535" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell465" type="cancer" dead="false" >
+  <circle cx="680.088" cy="650.613" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="680.088" cy="650.613" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell466" type="invasive cancer" dead="false" >
+  <circle cx="341.946" cy="669.308" r="8.41271" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="341.946" cy="669.308" r="5.05167" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell467" type="cancer" dead="false" >
+  <circle cx="351.41" cy="717.26" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="351.41" cy="717.26" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell468" type="cancer" dead="false" >
+  <circle cx="397.251" cy="728.232" r="8.21839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="397.251" cy="728.232" r="4.96448" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell469" type="cancer" dead="false" >
+  <circle cx="420.74" cy="657.705" r="7.72056" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="420.74" cy="657.705" r="4.69003" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell470" type="cancer" dead="false" >
+  <circle cx="435.616" cy="654.321" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="435.616" cy="654.321" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell471" type="cancer" dead="false" >
+  <circle cx="445.941" cy="672.209" r="8.36722" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="445.941" cy="672.209" r="5.03458" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell472" type="cancer" dead="false" >
+  <circle cx="458.223" cy="701.661" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="458.223" cy="701.661" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell473" type="cancer" dead="false" >
+  <circle cx="477.336" cy="676.399" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="477.336" cy="676.399" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell474" type="cancer" dead="false" >
+  <circle cx="514.237" cy="661.038" r="8.40774" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="514.237" cy="661.038" r="5.05022" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell475" type="cancer" dead="false" >
+  <circle cx="527.546" cy="696.036" r="8.41185" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="527.546" cy="696.036" r="5.05146" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell476" type="invasive cancer" dead="false" >
+  <circle cx="663.156" cy="1000.07" r="8.2942" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="663.156" cy="1000.07" r="5.00249" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell477" type="cancer" dead="false" >
+  <circle cx="570.816" cy="675.146" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="570.816" cy="675.146" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell478" type="cancer" dead="false" >
+  <circle cx="582.092" cy="664.139" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="582.092" cy="664.139" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell479" type="cancer" dead="false" >
+  <circle cx="600.318" cy="685.19" r="8.41015" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="600.318" cy="685.19" r="5.051" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell480" type="cancer" dead="false" >
+  <circle cx="637.411" cy="699.138" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="637.411" cy="699.138" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell481" type="cancer" dead="false" >
+  <circle cx="662.552" cy="676.287" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="662.552" cy="676.287" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell482" type="cancer" dead="false" >
+  <circle cx="377.811" cy="686.64" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="377.811" cy="686.64" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell483" type="cancer" dead="false" >
+  <circle cx="408.085" cy="693.934" r="8.29944" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="408.085" cy="693.934" r="5.00471" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell484" type="cancer" dead="false" >
+  <circle cx="430.487" cy="669.295" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="430.487" cy="669.295" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell485" type="cancer" dead="false" >
+  <circle cx="451.815" cy="686.925" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="451.815" cy="686.925" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell486" type="cancer" dead="false" >
+  <circle cx="440.493" cy="720.239" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="440.493" cy="720.239" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell487" type="cancer" dead="true" >
+  <circle cx="491.53" cy="673.784" r="3.19585" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="491.53" cy="673.784" r="2.55241" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell488" type="cancer" dead="false" >
+  <circle cx="505.426" cy="673.582" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="505.426" cy="673.582" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell489" type="cancer" dead="false" >
+  <circle cx="512.18" cy="699.043" r="8.41072" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="512.18" cy="699.043" r="5.05114" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell490" type="cancer" dead="false" >
+  <circle cx="541.382" cy="714.086" r="8.25377" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="541.382" cy="714.086" r="4.98209" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell491" type="cancer" dead="false" >
+  <circle cx="587.703" cy="694.032" r="7.1497" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="587.703" cy="694.032" r="4.34001" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell492" type="cancer" dead="false" >
+  <circle cx="585.592" cy="679.673" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="585.592" cy="679.673" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell606" type="cancer" dead="false" >
+  <circle cx="737.262" cy="516.268" r="8.34415" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="737.262" cy="516.268" r="5.02605" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell494" type="cancer" dead="false" >
+  <circle cx="613.792" cy="693.751" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="613.792" cy="693.751" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell495" type="cancer" dead="false" >
+  <circle cx="435.559" cy="684.449" r="8.41083" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="435.559" cy="684.449" r="5.05118" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell597" type="cancer" dead="false" >
+  <circle cx="669.165" cy="322.181" r="7.76811" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="669.165" cy="322.181" r="4.71991" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell497" type="cancer" dead="false" >
+  <circle cx="456.152" cy="717.522" r="8.40934" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="456.152" cy="717.522" r="5.05073" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell498" type="cancer" dead="true" >
+  <circle cx="470.644" cy="704.117" r="2.84772" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="470.644" cy="704.117" r="2.39601" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell499" type="cancer" dead="false" >
+  <circle cx="485.02" cy="690.212" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="485.02" cy="690.212" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell500" type="cancer" dead="false" >
+  <circle cx="502.467" cy="711.373" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="502.467" cy="711.373" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell501" type="cancer" dead="false" >
+  <circle cx="525.609" cy="711.769" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="525.609" cy="711.769" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell502" type="cancer" dead="false" >
+  <circle cx="556.1" cy="719.715" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="556.1" cy="719.715" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell503" type="cancer" dead="false" >
+  <circle cx="569.655" cy="724.957" r="7.02257" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="569.655" cy="724.957" r="4.25644" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell504" type="cancer" dead="false" >
+  <circle cx="600.244" cy="701.353" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="600.244" cy="701.353" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell505" type="cancer" dead="false" >
+  <circle cx="427.576" cy="711.023" r="8.41061" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="427.576" cy="711.023" r="5.05111" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell506" type="cancer" dead="false" >
+  <circle cx="471.98" cy="718.775" r="8.37431" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="471.98" cy="718.775" r="5.03754" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell507" type="cancer" dead="false" >
+  <circle cx="498.09" cy="726.033" r="7.89106" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="498.09" cy="726.033" r="4.78877" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell508" type="cancer" dead="false" >
+  <circle cx="513.525" cy="722.998" r="8.41271" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="513.525" cy="722.998" r="5.05167" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell711" type="cancer" dead="false" >
+  <circle cx="289.514" cy="531.794" r="6.95901" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="289.514" cy="531.794" r="4.21341" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell613" type="cancer" dead="false" >
+  <circle cx="315.118" cy="395.071" r="8.37096" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="315.118" cy="395.071" r="5.03631" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell638" type="cancer" dead="false" >
+  <circle cx="718.361" cy="374.128" r="8.30091" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="718.361" cy="374.128" r="5.00636" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell514" type="cancer" dead="false" >
+  <circle cx="578.785" cy="648.668" r="8.41236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="578.785" cy="648.668" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell515" type="cancer" dead="false" >
+  <circle cx="357.277" cy="560.126" r="8.41236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="357.277" cy="560.126" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell516" type="cancer" dead="false" >
+  <circle cx="395.041" cy="404.159" r="8.41236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="395.041" cy="404.159" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell660" type="cancer" dead="false" >
+  <circle cx="661.676" cy="630.521" r="8.18833" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="661.676" cy="630.521" r="4.94921" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell518" type="cancer" dead="false" >
+  <circle cx="636.372" cy="535.005" r="8.41233" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="636.372" cy="535.005" r="5.05159" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell519" type="cancer" dead="false" >
+  <circle cx="700.462" cy="514.347" r="8.41229" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="700.462" cy="514.347" r="5.05157" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell520" type="cancer" dead="false" >
+  <circle cx="640.758" cy="358.296" r="8.41077" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="640.758" cy="358.296" r="5.05117" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell521" type="cancer" dead="false" >
+  <circle cx="598.786" cy="626.942" r="8.41227" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="598.786" cy="626.942" r="5.05157" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell522" type="cancer" dead="false" >
+  <circle cx="479.878" cy="778.191" r="8.4122" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="479.878" cy="778.191" r="5.05155" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell523" type="cancer" dead="false" >
+  <circle cx="615.584" cy="295.618" r="8.21813" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="615.584" cy="295.618" r="4.96442" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell524" type="cancer" dead="false" >
+  <circle cx="292.483" cy="467.385" r="8.38581" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="292.483" cy="467.385" r="5.04223" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell525" type="cancer" dead="false" >
+  <circle cx="624.794" cy="229.262" r="8.41212" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.794" cy="229.262" r="5.05153" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell526" type="cancer" dead="false" >
+  <circle cx="369.35" cy="459.799" r="8.41211" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="369.35" cy="459.799" r="5.05153" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell527" type="cancer" dead="false" >
+  <circle cx="614.38" cy="677.604" r="8.41204" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="614.38" cy="677.604" r="5.05151" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell528" type="cancer" dead="false" >
+  <circle cx="428.277" cy="786.737" r="8.37992" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="428.277" cy="786.737" r="5.03989" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell529" type="cancer" dead="false" >
+  <circle cx="344.594" cy="424.864" r="8.41198" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="344.594" cy="424.864" r="5.05149" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell530" type="cancer" dead="false" >
+  <circle cx="328.667" cy="575.295" r="8.17325" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="328.667" cy="575.295" r="4.94545" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell531" type="cancer" dead="false" >
+  <circle cx="309.133" cy="538.355" r="8.41194" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="309.133" cy="538.355" r="5.05148" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell532" type="cancer" dead="false" >
+  <circle cx="558.123" cy="703.877" r="8.41187" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="558.123" cy="703.877" r="5.05147" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell533" type="cancer" dead="false" >
+  <circle cx="556.391" cy="670.624" r="8.41185" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="556.391" cy="670.624" r="5.05146" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell687" type="cancer" dead="false" >
+  <circle cx="493.447" cy="744.425" r="7.89106" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="493.447" cy="744.425" r="4.78877" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell684" type="cancer" dead="false" >
+  <circle cx="306.889" cy="494.049" r="7.92179" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="306.889" cy="494.049" r="4.80837" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell536" type="cancer" dead="false" >
+  <circle cx="437.3" cy="552.5" r="8.41172" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="437.3" cy="552.5" r="5.05142" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell537" type="cancer" dead="true" >
+  <circle cx="550.269" cy="692.282" r="1.63093" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="550.269" cy="692.282" r="1.59789" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell538" type="cancer" dead="false" >
+  <circle cx="593.924" cy="653.422" r="8.41057" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="593.924" cy="653.422" r="5.05112" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell539" type="cancer" dead="false" >
+  <circle cx="450.583" cy="269.576" r="8.41136" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="450.583" cy="269.576" r="5.05133" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell694" type="cancer" dead="false" >
+  <circle cx="682.802" cy="558.923" r="6.74967" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="682.802" cy="558.923" r="4.13791" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell541" type="cancer" dead="true" >
+  <circle cx="282.96" cy="538.375" r="2.84477" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="282.96" cy="538.375" r="2.39463" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell542" type="cancer" dead="false" >
+  <circle cx="291.189" cy="502.089" r="8.41112" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="291.189" cy="502.089" r="5.05126" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell543" type="cancer" dead="false" >
+  <circle cx="650.553" cy="341.858" r="8.39777" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="650.553" cy="341.858" r="5.04685" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell544" type="cancer" dead="false" >
+  <circle cx="465.79" cy="274.56" r="8.41098" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="465.79" cy="274.56" r="5.05122" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell545" type="cancer" dead="false" >
+  <circle cx="423.971" cy="695.649" r="8.41083" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="423.971" cy="695.649" r="5.05118" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell546" type="cancer" dead="false" >
+  <circle cx="500.82" cy="688.157" r="8.41072" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="500.82" cy="688.157" r="5.05114" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell547" type="cancer" dead="false" >
+  <circle cx="640.524" cy="378.846" r="8.41072" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="640.524" cy="378.846" r="5.05114" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell548" type="cancer" dead="false" >
+  <circle cx="425.92" cy="726.878" r="8.41061" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="425.92" cy="726.878" r="5.05111" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell690" type="cancer" dead="false" >
+  <circle cx="679.108" cy="332.92" r="7.76811" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="679.108" cy="332.92" r="4.71991" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell550" type="cancer" dead="false" >
+  <circle cx="400.811" cy="482.534" r="8.41055" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="400.811" cy="482.534" r="5.05109" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell551" type="cancer" dead="false" >
+  <circle cx="448.522" cy="541.197" r="8.41006" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="448.522" cy="541.197" r="5.05097" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell552" type="cancer" dead="false" >
+  <circle cx="597.364" cy="669.11" r="8.41015" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="597.364" cy="669.11" r="5.051" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell553" type="cancer" dead="false" >
+  <circle cx="654.735" cy="688.912" r="8.41049" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="654.735" cy="688.912" r="5.05108" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell554" type="cancer" dead="false" >
+  <circle cx="301.178" cy="402.46" r="8.37096" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="301.178" cy="402.46" r="5.03631" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell555" type="cancer" dead="false" >
+  <circle cx="627.294" cy="686.663" r="8.41016" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="627.294" cy="686.663" r="5.05098" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell556" type="cancer" dead="false" >
+  <circle cx="539.309" cy="352.883" r="8.41016" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="539.309" cy="352.883" r="5.05098" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell557" type="invasive cancer" dead="false" >
+  <circle cx="347.297" cy="507.646" r="8.41002" stroke-width="0.5" stroke="black" fill="red"/>
+  <circle cx="347.297" cy="507.646" r="5.05093" stroke-width="0.5" stroke="red" fill="red"/>
+   </g>
+   <g id="cell558" type="cancer" dead="false" >
+  <circle cx="621.801" cy="509.221" r="8.34374" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="621.801" cy="509.221" r="5.02465" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell559" type="cancer" dead="false" >
+  <circle cx="393.928" cy="647.136" r="8.4097" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="393.928" cy="647.136" r="5.05084" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell560" type="cancer" dead="false" >
+  <circle cx="536.994" cy="641.367" r="8.40944" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="536.994" cy="641.367" r="5.05076" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell561" type="cancer" dead="false" >
+  <circle cx="447.146" cy="734.735" r="8.40934" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="447.146" cy="734.735" r="5.05073" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell562" type="cancer" dead="false" >
+  <circle cx="462.653" cy="360.976" r="8.40925" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="462.653" cy="360.976" r="5.0507" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell563" type="cancer" dead="false" >
+  <circle cx="551.152" cy="655.25" r="8.40898" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="551.152" cy="655.25" r="5.05063" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell565" type="cancer" dead="false" >
+  <circle cx="441.212" cy="595.773" r="8.40895" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="441.212" cy="595.773" r="5.05061" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell567" type="cancer" dead="false" >
+  <circle cx="465.263" cy="748.025" r="8.40008" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="465.263" cy="748.025" r="5.04776" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell568" type="cancer" dead="false" >
+  <circle cx="649.152" cy="525.173" r="8.40826" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="649.152" cy="525.173" r="5.05039" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell570" type="cancer" dead="false" >
+  <circle cx="629.169" cy="347.254" r="8.40801" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="629.169" cy="347.254" r="5.05031" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell571" type="cancer" dead="false" >
+  <circle cx="672.77" cy="601.698" r="8.40788" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="672.77" cy="601.698" r="5.05027" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell572" type="cancer" dead="false" >
+  <circle cx="487.106" cy="646.585" r="8.33003" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="487.106" cy="646.585" r="5.01867" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell573" type="cancer" dead="false" >
+  <circle cx="525.452" cy="309.951" r="8.06389" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="525.452" cy="309.951" r="4.88431" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell574" type="cancer" dead="false" >
+  <circle cx="268.288" cy="330.656" r="8.4076" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="268.288" cy="330.656" r="5.05018" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell576" type="cancer" dead="false" >
+  <circle cx="711.209" cy="502.63" r="8.4065" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="711.209" cy="502.63" r="5.04982" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell577" type="cancer" dead="false" >
+  <circle cx="424.032" cy="329.612" r="8.40584" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="424.032" cy="329.612" r="5.04964" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell578" type="cancer" dead="false" >
+  <circle cx="379.948" cy="325.341" r="8.40632" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="379.948" cy="325.341" r="5.04976" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell579" type="cancer" dead="true" >
+  <circle cx="401.648" cy="672.892" r="1.41302" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="401.648" cy="672.892" r="1.39953" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell580" type="cancer" dead="false" >
+  <circle cx="719.244" cy="477.218" r="8.40537" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="719.244" cy="477.218" r="5.04944" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell581" type="cancer" dead="false" >
+  <circle cx="694.22" cy="586.095" r="8.40537" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="694.22" cy="586.095" r="5.04944" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell582" type="cancer" dead="false" >
+  <circle cx="641.957" cy="632.992" r="8.40494" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="641.957" cy="632.992" r="5.04929" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell583" type="cancer" dead="false" >
+  <circle cx="561.93" cy="688.382" r="8.40408" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="561.93" cy="688.382" r="5.04904" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell584" type="cancer" dead="false" >
+  <circle cx="295.164" cy="544.927" r="8.31831" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="295.164" cy="544.927" r="5.01361" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell585" type="cancer" dead="false" >
+  <circle cx="742.429" cy="533.721" r="8.40403" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="742.429" cy="533.721" r="5.04898" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell590" type="cancer" dead="false" >
+  <circle cx="507.643" cy="738.068" r="8.40008" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="507.643" cy="738.068" r="5.04776" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell593" type="cancer" dead="false" >
+  <circle cx="742.082" cy="500.952" r="8.40056" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="742.082" cy="500.952" r="5.04776" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell594" type="cancer" dead="false" >
+  <circle cx="333.043" cy="539.249" r="8.39913" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="333.043" cy="539.249" r="5.04725" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell599" type="cancer" dead="false" >
+  <circle cx="649.962" cy="392.098" r="8.39473" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="649.962" cy="392.098" r="5.04562" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell686" type="cancer" dead="false" >
+  <circle cx="497.862" cy="158.291" r="7.65549" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="497.862" cy="158.291" r="4.6742" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell602" type="cancer" dead="false" >
+  <circle cx="688.502" cy="600.781" r="8.38714" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="688.502" cy="600.781" r="5.04294" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell603" type="cancer" dead="false" >
+  <circle cx="680.873" cy="347.671" r="7.97121" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="680.873" cy="347.671" r="4.83648" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell604" type="cancer" dead="false" >
+  <circle cx="351.346" cy="288.16" r="6.78128" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="351.346" cy="288.16" r="4.1626" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell605" type="cancer" dead="false" >
+  <circle cx="307.809" cy="641.961" r="8.35221" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="307.809" cy="641.961" r="5.02914" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell607" type="cancer" dead="false" >
+  <circle cx="321.687" cy="494.931" r="7.92179" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="321.687" cy="494.931" r="4.80837" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell608" type="cancer" dead="false" >
+  <circle cx="714.98" cy="358.695" r="8.30091" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="714.98" cy="358.695" r="5.00636" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell609" type="cancer" dead="false" >
+  <circle cx="457.843" cy="255.459" r="8.38454" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="457.843" cy="255.459" r="5.04168" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell610" type="cancer" dead="false" >
+  <circle cx="419.52" cy="800.079" r="8.37992" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="419.52" cy="800.079" r="5.03989" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell611" type="cancer" dead="false" >
+  <circle cx="462.918" cy="732.052" r="8.37431" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="462.918" cy="732.052" r="5.03754" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell615" type="cancer" dead="false" >
+  <circle cx="461.626" cy="674.112" r="8.36722" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="461.626" cy="674.112" r="5.03458" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell617" type="cancer" dead="false" >
+  <circle cx="319.5" cy="631.263" r="8.35221" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="319.5" cy="631.263" r="5.02914" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell619" type="cancer" dead="false" >
+  <circle cx="483.915" cy="162.432" r="7.65549" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="483.915" cy="162.432" r="4.6742" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell620" type="cancer" dead="false" >
+  <circle cx="424.845" cy="643.2" r="8.36032" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="424.845" cy="643.2" r="5.03165" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell621" type="cancer" dead="false" >
+  <circle cx="726.438" cy="498.852" r="8.34415" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="726.438" cy="498.852" r="5.02605" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell624" type="cancer" dead="false" >
+  <circle cx="624.472" cy="493.585" r="8.35236" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="624.472" cy="493.585" r="5.02821" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell627" type="cancer" dead="false" >
+  <circle cx="609.798" cy="498.787" r="8.34374" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="609.798" cy="498.787" r="5.02465" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell628" type="cancer" dead="false" >
+  <circle cx="749.373" cy="457.53" r="7.28688" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="749.373" cy="457.53" r="4.437" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell630" type="cancer" dead="false" >
+  <circle cx="700.437" cy="434.068" r="8.33699" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="700.437" cy="434.068" r="5.02141" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell631" type="cancer" dead="false" >
+  <circle cx="673.77" cy="452.076" r="8.33699" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="673.77" cy="452.076" r="5.02141" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell632" type="cancer" dead="false" >
+  <circle cx="493.958" cy="664.329" r="8.33003" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="493.958" cy="664.329" r="5.01867" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell634" type="cancer" dead="false" >
+  <circle cx="553.638" cy="215.663" r="8.32543" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="553.638" cy="215.663" r="5.01617" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell635" type="cancer" dead="false" >
+  <circle cx="279.359" cy="568.535" r="8.23038" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="279.359" cy="568.535" r="4.9747" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell636" type="cancer" dead="false" >
+  <circle cx="771.465" cy="213.53" r="8.32291" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="771.465" cy="213.53" r="5.01502" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell637" type="cancer" dead="false" >
+  <circle cx="264.44" cy="516.13" r="8.31766" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="264.44" cy="516.13" r="5.0126" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell639" type="cancer" dead="false" >
+  <circle cx="418.478" cy="409.827" r="8.30618" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="418.478" cy="409.827" r="5.00727" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell640" type="cancer" dead="false" >
+  <circle cx="419.66" cy="680.642" r="8.29944" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="419.66" cy="680.642" r="5.00471" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell642" type="cancer" dead="false" >
+  <circle cx="282.362" cy="553.325" r="8.23038" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="282.362" cy="553.325" r="4.9747" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell643" type="cancer" dead="false" >
+  <circle cx="341.204" cy="366.442" r="6.60645" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="341.204" cy="366.442" r="3.9893" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell645" type="cancer" dead="true" >
+  <circle cx="551.512" cy="282.095" r="1.27166" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="551.512" cy="282.095" r="1.26074" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell647" type="cancer" dead="false" >
+  <circle cx="543.199" cy="698.553" r="8.25377" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="543.199" cy="698.553" r="4.98209" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell648" type="cancer" dead="false" >
+  <circle cx="249.864" cy="531.964" r="8.24914" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="249.864" cy="531.964" r="4.97981" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell649" type="cancer" dead="false" >
+  <circle cx="285.863" cy="413.77" r="8.22386" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="285.863" cy="413.77" r="4.96983" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell651" type="cancer" dead="false" >
+  <circle cx="605.409" cy="352.904" r="8.22925" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="605.409" cy="352.904" r="4.96993" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell652" type="cancer" dead="false" >
+  <circle cx="531.971" cy="681.498" r="8.21783" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="531.971" cy="681.498" r="4.96434" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell653" type="cancer" dead="false" >
+  <circle cx="391.982" cy="694.314" r="8.21839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="391.982" cy="694.314" r="4.96448" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell654" type="cancer" dead="false" >
+  <circle cx="645.256" cy="144.079" r="8.21813" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="645.256" cy="144.079" r="4.96442" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell655" type="cancer" dead="false" >
+  <circle cx="590.177" cy="64.3863" r="8.21273" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="590.177" cy="64.3863" r="4.96162" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell656" type="cancer" dead="false" >
+  <circle cx="309.225" cy="578.035" r="8.17325" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="309.225" cy="578.035" r="4.94545" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell657" type="cancer" dead="false" >
+  <circle cx="360.599" cy="642.639" r="8.20689" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="360.599" cy="642.639" r="4.95867" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell659" type="cancer" dead="false" >
+  <circle cx="721.861" cy="513.823" r="8.18833" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="721.861" cy="513.823" r="4.94921" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell661" type="cancer" dead="false" >
+  <circle cx="362.3" cy="689.417" r="8.16788" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="362.3" cy="689.417" r="4.93873" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell662" type="cancer" dead="false" >
+  <circle cx="649.644" cy="309.52" r="8.06272" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="649.644" cy="309.52" r="4.89331" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell663" type="cancer" dead="false" >
+  <circle cx="345" cy="327.631" r="8.1609" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="345" cy="327.631" r="4.93506" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell664" type="cancer" dead="false" >
+  <circle cx="613.118" cy="257.766" r="8.15353" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="613.118" cy="257.766" r="4.93122" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell665" type="cancer" dead="true" >
+  <circle cx="357.433" cy="432.08" r="4.25546" stroke-width="0.5" stroke="black" fill="black"/>
+  <circle cx="357.433" cy="432.08" r="2.98854" stroke-width="0.5" stroke="black" fill="black"/>
+   </g>
+   <g id="cell666" type="cancer" dead="false" >
+  <circle cx="371.136" cy="522.346" r="7.843" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="371.136" cy="522.346" r="4.77443" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell667" type="cancer" dead="false" >
+  <circle cx="86.2019" cy="410.4" r="8.13008" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="86.2019" cy="410.4" r="4.91894" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell668" type="cancer" dead="false" >
+  <circle cx="528.941" cy="295.819" r="8.1218" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="528.941" cy="295.819" r="4.91457" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell669" type="cancer" dead="false" >
+  <circle cx="708.596" cy="309.851" r="8.1218" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="708.596" cy="309.851" r="4.91457" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell670" type="cancer" dead="false" >
+  <circle cx="384.507" cy="572.621" r="8.10448" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="384.507" cy="572.621" r="4.90539" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell671" type="cancer" dead="false" >
+  <circle cx="235.165" cy="449.202" r="8.09544" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="235.165" cy="449.202" r="4.90058" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell673" type="cancer" dead="false" >
+  <circle cx="478.033" cy="328.122" r="8.07654" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="478.033" cy="328.122" r="4.89046" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell674" type="cancer" dead="false" >
+  <circle cx="521.653" cy="326.368" r="8.06389" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="521.653" cy="326.368" r="4.88431" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell675" type="cancer" dead="false" >
+  <circle cx="647.573" cy="326.827" r="7.92635" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="647.573" cy="326.827" r="4.82094" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell676" type="cancer" dead="false" >
+  <circle cx="494.582" cy="172.802" r="7.98429" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="494.582" cy="172.802" r="4.84487" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell677" type="cancer" dead="false" >
+  <circle cx="671.783" cy="540.182" r="8.01277" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="671.783" cy="540.182" r="4.85584" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell678" type="cancer" dead="false" >
+  <circle cx="662.547" cy="552.276" r="8.00101" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="662.547" cy="552.276" r="4.84939" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell679" type="cancer" dead="false" >
+  <circle cx="652.112" cy="368.935" r="7.99992" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="652.112" cy="368.935" r="4.84908" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell680" type="cancer" dead="false" >
+  <circle cx="693.656" cy="330.68" r="7.97121" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="693.656" cy="330.68" r="4.83648" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell682" type="cancer" dead="false" >
+  <circle cx="705.689" cy="339.564" r="7.81703" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="705.689" cy="339.564" r="4.76046" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell683" type="cancer" dead="false" >
+  <circle cx="405.928" cy="536.648" r="7.95045" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="405.928" cy="536.648" r="4.82139" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell693" type="cancer" dead="false" >
+  <circle cx="399.775" cy="681.344" r="7.72056" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="399.775" cy="681.344" r="4.69003" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell695" type="cancer" dead="false" >
+  <circle cx="383.18" cy="506.116" r="7.70049" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="383.18" cy="506.116" r="4.67828" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell697" type="cancer" dead="false" >
+  <circle cx="651.812" cy="579.263" r="7.56839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="651.812" cy="579.263" r="4.59998" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell698" type="cancer" dead="false" >
+  <circle cx="357.074" cy="300.245" r="7.5537" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="357.074" cy="300.245" r="4.59462" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell699" type="cancer" dead="false" >
+  <circle cx="619.208" cy="358.55" r="7.56839" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="619.208" cy="358.55" r="4.59998" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell700" type="cancer" dead="false" >
+  <circle cx="335.173" cy="694.98" r="7.51976" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="335.173" cy="694.98" r="4.57072" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell701" type="cancer" dead="false" >
+  <circle cx="386.918" cy="674.941" r="7.51976" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="386.918" cy="674.941" r="4.57072" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell702" type="cancer" dead="false" >
+  <circle cx="500.157" cy="360.52" r="7.46429" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="500.157" cy="360.52" r="4.54357" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell703" type="cancer" dead="false" >
+  <circle cx="352.66" cy="275.514" r="6.78128" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="352.66" cy="275.514" r="4.1626" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell705" type="cancer" dead="false" >
+  <circle cx="646.553" cy="287.857" r="7.00853" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="646.553" cy="287.857" r="4.29139" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell706" type="cancer" dead="false" >
+  <circle cx="671.154" cy="562.612" r="6.74967" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="671.154" cy="562.612" r="4.13791" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell707" type="cancer" dead="false" >
+  <circle cx="574.313" cy="696.373" r="7.1497" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="574.313" cy="696.373" r="4.34001" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell708" type="cancer" dead="false" >
+  <circle cx="686.866" cy="428.478" r="7.09737" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="686.866" cy="428.478" r="4.31839" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell710" type="cancer" dead="false" >
+  <circle cx="582.385" cy="721.273" r="7.02257" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="582.385" cy="721.273" r="4.25644" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell712" type="cancer" dead="false" >
+  <circle cx="240.242" cy="462.216" r="6.62915" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="240.242" cy="462.216" r="4.03522" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell714" type="cancer" dead="false" >
+  <circle cx="423.613" cy="584.622" r="6.73287" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="423.613" cy="584.622" r="4.05039" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+   <g id="cell715" type="cancer" dead="false" >
+  <circle cx="329.948" cy="368.625" r="6.60645" stroke-width="0.5" stroke="black" fill="grey"/>
+  <circle cx="329.948" cy="368.625" r="3.9893" stroke-width="0.5" stroke="grey" fill="grey"/>
+   </g>
+  </g>
+ </g>
+  <rect x="775" y="1035" width="200" height="10" stroke-width="2" stroke="rgb(255,255,255)" fill="rgb(0,0,0)"/>
+  <text x="781.25" y="1028.75"
+   font-family="Arial" font-size="25" fill="black" >
+   200 &#956;m
+  </text>
+  <text x="25" y="1045"
+   font-family="Arial" font-size="18.75" fill="black" >
+   0 days, 0 hours, 1 minutes, and 11.0143 seconds
+  </text>
+  <rect x="0" y="70" width="1000" height="1000" stroke-width="2" stroke="rgb(0,0,0)" fill="none"/>
+  <rect x="1025" y="70" width="25" height="975" stroke-width="2" stroke="black" fill="none"/>
+</svg>

@@ -1,0 +1,66 @@
+Starting on Wed Nov 19 14:49:28 EST 2025
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model1/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model1/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model1/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model1/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+
+
+▐▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌
+▐~~███████████~~~~█████████~~██████~~~██████~██████~~~██████~▌
+▐~░░███░░░░░███~~███░░░░░███░░██████~██████~░░██████~██████~~▌
+▐~~░███~~~~░███~███~~~~~░░░~~░███░█████░███~~░███░█████░███~~▌
+▐~~░██████████~░███~~~~~~~~~~░███░░███~░███~~░███░░███~░███~~▌
+▐~~░███░░░░░░~~░███~~~~~~~~~~░███~░░░~~░███~~░███~░░░~~░███~~▌
+▐~~░███~~~~~~~~░░███~~~~~███~░███~~~~~~░███~~░███~~~~~~░███~~▌
+▐~~█████~~~~~~~~░░█████████~~█████~~~~~█████~█████~~~~~█████~▌
+▐~░░░░░~~~~~~~~~~░░░░░░░░░~~░░░░░~~~~~░░░░░~░░░░░~~~~~░░░░░~~▌
+▐▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌
+
+
+  
+PhysiCellModelManager.jl v0.1.7
+-------------------------------
+Path to PhysiCell:       /home/hpc/younge4/install_physicell/PCMM_Model1/PhysiCell
+Path to data:            /home/hpc/younge4/install_physicell/PCMM_Model1/data
+Path to database:        /home/hpc/younge4/install_physicell/PCMM_Model1/data/pcmm.db
+Path to inputs.toml:     /home/hpc/younge4/install_physicell/PCMM_Model1/data/inputs/inputs.toml
+PhysiCell version:       (drbergman) 1.14.2-drbergman-2.3.1 COMMITTED ON 2025-10-10 11:19:36 -0400
+Compiler:                g++
+Running on HPC:          true
+Max parallel sims:       1
+ERROR: LoadError: ArgumentError: Unrecognized four tokens for configPath: ("cancer", "mechanics", "cell_cell_adhesion_strength", 0)
+Possible four tokens include:
+- `configPath(<cell_type>, "cycle", "duration", <index>)` (see `cyclePath`)
+- `configPath(<cell_type>, "cycle", "rate", <start_index>)` (see `cyclePath`)
+- `configPath(<cell_type>, "necrosis", "duration", <index>)` (see `necrosisPath`)
+- `configPath(<cell_type>, "necrosis", "transition_rate", <start_index>)` (see `necrosisPath`)
+- `configPath(<cell_type>, "initial_parameter_distribution", <behavior>, <parameter>)` (see `initialParameterDistributionPath`)
+
+Stacktrace:
+ [1] configPath(::String, ::Vararg{Union{AbstractString, Integer}})
+   @ PhysiCellModelManager ~/.julia/packages/PhysiCellModelManager/p9kol/src/configuration.jl:533
+ [2] top-level scope
+   @ ~/install_physicell/PCMM_Model1/scripts/GenerateData.jl:58
+in expression starting at /home/hpc/younge4/install_physicell/PCMM_Model1/scripts/GenerateData.jl:58
+Finished on Wed Nov 19 14:49:43 EST 2025

@@ -1,0 +1,8 @@
+// cancer
+//   └─set cycle entry
+//     └─mediating between 0 ≤ 0 ≤ 0.002945 using a decreasing_dominant mediator
+//       └─decreasing using multivariate_hill aggregator
+cancer,pressure,decreases,cycle entry,0,1,4,0
+//       └─increasing using multivariate_hill aggregator
+cancer,oxygen,increases,cycle entry,0.002945,5.375,4,0
+

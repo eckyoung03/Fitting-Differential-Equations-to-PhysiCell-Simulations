@@ -1,0 +1,1348 @@
+Using config file /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/configs/model_3/config_variations/config_variation_2.xml ... 
+Setting up RNG with seed 0
+1
+dc? 1
+User parameters in XML config file: 
+Bool parameters:: 
+
+Int parameters:: 
+number_of_cells: 0 [none]
+
+Double parameters:: 
+
+String parameters:: 
+
+
+Copying /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/configs/model_3/config_variations/config_variation_2.xml to output folder.
+which boundaries?
+1 1 1 1 0 0
+
+Microenvironment summary: microenvironment: 
+
+Mesh information: 
+type: uniform Cartesian
+Domain: [-500,500] micron x [-500,500] micron x [-10,10] micron
+   resolution: dx = 20 micron
+   voxels: 2500
+   voxel faces: 0
+   volume: 2e+07 cubic micron
+Densities: (1 total)
+   oxygen:
+     units: dimensionless
+     diffusion coefficient: 100000 micron^2 / min
+     decay rate: 0.1 min^-1
+     diffusion length scale: 1000 micron
+     initial condition: 38 dimensionless
+     boundary condition: 38 dimensionless (enabled: false)
+
+Pre-processing type 0 named cancer
+Processing cancer ... 
+Note: setting cell definition to 2D based on microenvironment domain settings ... 
+  --------- attachment_elastic_constant = 0.01
+Signals: 
+=======
+0 : oxygen
+1 : intracellular oxygen
+2 : oxygen gradient
+3 : current cycle phase
+4 : elapsed time in phase
+5 : pressure
+6 : volume
+7 : contact with cancer
+8 : contact with live cell
+9 : contact with dead cell
+10 : contact with apoptotic cell
+11 : contact with necrotic cell
+12 : contact with other dead cell
+13 : contact with basement membrane
+14 : number of attachments
+15 : number of spring attachments
+16 : damage
+17 : damage delivered
+18 : attacking
+19 : dead
+20 : total attack time
+21 : time
+22 : custom:sample
+23 : apoptotic
+24 : necrotic
+
+
+Behaviors: 
+=========
+0 : oxygen secretion
+1 : oxygen secretion target
+2 : oxygen uptake
+3 : oxygen export
+4 : cycle entry
+5 : exit from cycle phase 1
+6 : exit from cycle phase 2
+7 : exit from cycle phase 3
+8 : exit from cycle phase 4
+9 : exit from cycle phase 5
+10 : apoptosis
+11 : necrosis
+12 : migration speed
+13 : migration bias
+14 : migration persistence time
+15 : chemotactic response to oxygen
+16 : cell-cell adhesion
+17 : cell-cell adhesion elastic constant
+18 : adhesive affinity to cancer
+19 : relative maximum adhesion distance
+20 : cell-cell repulsion
+21 : cell-BM adhesion
+22 : cell-BM repulsion
+23 : phagocytose apoptotic cell
+24 : phagocytose necrotic cell
+25 : phagocytose other dead cell
+26 : phagocytose cancer
+27 : attack cancer
+28 : fuse to cancer
+29 : transition to cancer
+30 : asymmetric division to cancer
+31 : extended asymmetric division to cancer and cancer
+32 : custom:sample
+33 : is_movable
+34 : immunogenicity to cancer
+35 : cell attachment rate
+36 : cell detachment rate
+37 : maximum number of cell attachments
+38 : attack damage rate
+39 : attack duration
+40 : damage rate
+41 : damage repair rate
+
+
+	Processing ruleset in /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/rulesets_collections/model_3/rulesets_collection_variations/rulesets_collection_variation_28.xml ... 
+	Format: XML
+Using rules file /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/rulesets_collections/model_3/rulesets_collection_variations/rulesets_collection_variation_28.xml ... 
+Copying /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/rulesets_collections/model_3/rulesets_collection_variations/rulesets_collection_variation_28.xml to output folder.
+// cancer
+//   └─set cycle entry
+//     └─mediating between 0 ≤ 0 ≤ 0.002945 using a decreasing_dominant mediator
+//       └─decreasing using multivariate_hill aggregator
+cancer,pressure,decreases,cycle entry,0,1,4,0
+//       └─increasing using multivariate_hill aggregator
+cancer,oxygen,increases,cycle entry,0.002945,5.375,4,0
+
+Exporting rules to file /home/hpc/younge4/install_physicell/PCMM_Model3/data/outputs/simulations/54/output/cell_rules_parsed.csv
+0 :: type:0 name: cancer
+	 cycle model: Live (code=5)
+		Phase 0: Live
+		Cycle transitions: 
+		-----------------
+		Live --> Live w mean duration inf min
+	 death models: 
+		0 : Apoptosis (code=100) with rate 5.31667e-05 1/min
+		death phase transitions: 
+		------------------------
+		Apoptotic --> Debris w mean duration 516 min
+		1 : Necrosis (code=101) with rate 0 1/min
+		death phase transitions: 
+		------------------------
+		Necrotic (swelling) --> Necrotic (lysed) w mean duration 1e-16 min
+		Necrotic (lysed) --> Debris w mean duration 86400 min
+	 key functions: 
+		 migration bias rule: false
+		 custom rule: true
+		 phenotype rule: true
+		 volume update function: true
+		 mechanics function: true
+		 contact function: true
+		 cell division function: false
+	motility (enabled: false in 2D)
+		speed: 1 micron/min
+		bias: 0.5 
+		persistence time: 1 min
+		chemotaxis (enabled: false)
+			along 1 * grad(oxygen) 
+	mechanics:
+		cell_cell_adhesion_strength: 0.4
+		cell_cell_repulsion_strength: 10
+		rel max adhesion dist: 1.25
+		cell_BM_adhesion_strength: 4
+		cell_BM_repulsion_strength: 100
+		attachment_elastic_constant: 0.01
+		attachment_rate: 0
+		detachment_rate: 0
+	custom data: 
+		sample: 1 dimensionless
+	custom vector data: 
+			NOTE: custom vector data will eventually be merged with custom data
+Placing cells of type cancer ... 
+
+Loading cells from CSV file /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/ics/cells/model_3/cells.csv ... 
+Loading cells from detailed (v2) CSV file /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/ics/cells/model_3/cells.csv ... 
+Creating cancer (type=0) at -65.3966 -185.429 0 
+Creating cancer (type=0) at -48.5712 -185.429 0 
+Creating cancer (type=0) at -31.7458 -185.429 0 
+Creating cancer (type=0) at -14.9204 -185.429 0 
+Creating cancer (type=0) at 1.90505 -185.429 0 
+Creating cancer (type=0) at 18.7305 -185.429 0 
+Creating cancer (type=0) at 35.5559 -185.429 0 
+Creating cancer (type=0) at 52.3813 -185.429 0 
+Creating cancer (type=0) at 69.2067 -185.429 0 
+Creating cancer (type=0) at -90.6348 -170.858 0 
+Creating cancer (type=0) at -73.8093 -170.858 0 
+Creating cancer (type=0) at -56.9839 -170.858 0 
+Creating cancer (type=0) at -40.1585 -170.858 0 
+Creating cancer (type=0) at -23.3331 -170.858 0 
+Creating cancer (type=0) at -6.50766 -170.858 0 
+Creating cancer (type=0) at 10.3178 -170.858 0 
+Creating cancer (type=0) at 27.1432 -170.858 0 
+Creating cancer (type=0) at 43.9686 -170.858 0 
+Creating cancer (type=0) at 60.794 -170.858 0 
+Creating cancer (type=0) at 77.6194 -170.858 0 
+Creating cancer (type=0) at 94.4449 -170.858 0 
+Creating cancer (type=0) at -115.873 -156.286 0 
+Creating cancer (type=0) at -99.0475 -156.286 0 
+Creating cancer (type=0) at -82.2221 -156.286 0 
+Creating cancer (type=0) at -65.3966 -156.286 0 
+Creating cancer (type=0) at -48.5712 -156.286 0 
+Creating cancer (type=0) at -31.7458 -156.286 0 
+Creating cancer (type=0) at -14.9204 -156.286 0 
+Creating cancer (type=0) at 1.90505 -156.286 0 
+Creating cancer (type=0) at 18.7305 -156.286 0 
+Creating cancer (type=0) at 35.5559 -156.286 0 
+Creating cancer (type=0) at 52.3813 -156.286 0 
+Creating cancer (type=0) at 69.2067 -156.286 0 
+Creating cancer (type=0) at 86.0322 -156.286 0 
+Creating cancer (type=0) at 102.858 -156.286 0 
+Creating cancer (type=0) at 119.683 -156.286 0 
+Creating cancer (type=0) at -141.111 -141.715 0 
+Creating cancer (type=0) at -124.286 -141.715 0 
+Creating cancer (type=0) at -107.46 -141.715 0 
+Creating cancer (type=0) at -90.6348 -141.715 0 
+Creating cancer (type=0) at -73.8093 -141.715 0 
+Creating cancer (type=0) at -56.9839 -141.715 0 
+Creating cancer (type=0) at -40.1585 -141.715 0 
+Creating cancer (type=0) at -23.3331 -141.715 0 
+Creating cancer (type=0) at -6.50766 -141.715 0 
+Creating cancer (type=0) at 10.3178 -141.715 0 
+Creating cancer (type=0) at 27.1432 -141.715 0 
+Creating cancer (type=0) at 43.9686 -141.715 0 
+Creating cancer (type=0) at 60.794 -141.715 0 
+Creating cancer (type=0) at 77.6194 -141.715 0 
+Creating cancer (type=0) at 94.4449 -141.715 0 
+Creating cancer (type=0) at 111.27 -141.715 0 
+Creating cancer (type=0) at 128.096 -141.715 0 
+Creating cancer (type=0) at -149.524 -127.144 0 
+Creating cancer (type=0) at -132.698 -127.144 0 
+Creating cancer (type=0) at -115.873 -127.144 0 
+Creating cancer (type=0) at -99.0475 -127.144 0 
+Creating cancer (type=0) at -82.2221 -127.144 0 
+Creating cancer (type=0) at -65.3966 -127.144 0 
+Creating cancer (type=0) at -48.5712 -127.144 0 
+Creating cancer (type=0) at -31.7458 -127.144 0 
+Creating cancer (type=0) at -14.9204 -127.144 0 
+Creating cancer (type=0) at 1.90505 -127.144 0 
+Creating cancer (type=0) at 18.7305 -127.144 0 
+Creating cancer (type=0) at 35.5559 -127.144 0 
+Creating cancer (type=0) at 52.3813 -127.144 0 
+Creating cancer (type=0) at 69.2067 -127.144 0 
+Creating cancer (type=0) at 86.0322 -127.144 0 
+Creating cancer (type=0) at 102.858 -127.144 0 
+Creating cancer (type=0) at 119.683 -127.144 0 
+Creating cancer (type=0) at 136.508 -127.144 0 
+Creating cancer (type=0) at 153.334 -127.144 0 
+Creating cancer (type=0) at -157.936 -112.573 0 
+Creating cancer (type=0) at -141.111 -112.573 0 
+Creating cancer (type=0) at -124.286 -112.573 0 
+Creating cancer (type=0) at -107.46 -112.573 0 
+Creating cancer (type=0) at -90.6348 -112.573 0 
+Creating cancer (type=0) at -73.8093 -112.573 0 
+Creating cancer (type=0) at -56.9839 -112.573 0 
+Creating cancer (type=0) at -40.1585 -112.573 0 
+Creating cancer (type=0) at -23.3331 -112.573 0 
+Creating cancer (type=0) at -6.50766 -112.573 0 
+Creating cancer (type=0) at 10.3178 -112.573 0 
+Creating cancer (type=0) at 27.1432 -112.573 0 
+Creating cancer (type=0) at 43.9686 -112.573 0 
+Creating cancer (type=0) at 60.794 -112.573 0 
+Creating cancer (type=0) at 77.6194 -112.573 0 
+Creating cancer (type=0) at 94.4449 -112.573 0 
+Creating cancer (type=0) at 111.27 -112.573 0 
+Creating cancer (type=0) at 128.096 -112.573 0 
+Creating cancer (type=0) at 144.921 -112.573 0 
+Creating cancer (type=0) at 161.747 -112.573 0 
+Creating cancer (type=0) at -166.349 -98.0013 0 
+Creating cancer (type=0) at -149.524 -98.0013 0 
+Creating cancer (type=0) at -132.698 -98.0013 0 
+Creating cancer (type=0) at -115.873 -98.0013 0 
+Creating cancer (type=0) at -99.0475 -98.0013 0 
+Creating cancer (type=0) at -82.2221 -98.0013 0 
+Creating cancer (type=0) at -65.3966 -98.0013 0 
+Creating cancer (type=0) at -48.5712 -98.0013 0 
+Creating cancer (type=0) at -31.7458 -98.0013 0 
+Creating cancer (type=0) at -14.9204 -98.0013 0 
+Creating cancer (type=0) at 1.90505 -98.0013 0 
+Creating cancer (type=0) at 18.7305 -98.0013 0 
+Creating cancer (type=0) at 35.5559 -98.0013 0 
+Creating cancer (type=0) at 52.3813 -98.0013 0 
+Creating cancer (type=0) at 69.2067 -98.0013 0 
+Creating cancer (type=0) at 86.0322 -98.0013 0 
+Creating cancer (type=0) at 102.858 -98.0013 0 
+Creating cancer (type=0) at 119.683 -98.0013 0 
+Creating cancer (type=0) at 136.508 -98.0013 0 
+Creating cancer (type=0) at 153.334 -98.0013 0 
+Creating cancer (type=0) at 170.159 -98.0013 0 
+Creating cancer (type=0) at -174.762 -83.4301 0 
+Creating cancer (type=0) at -157.936 -83.4301 0 
+Creating cancer (type=0) at -141.111 -83.4301 0 
+Creating cancer (type=0) at -124.286 -83.4301 0 
+Creating cancer (type=0) at -107.46 -83.4301 0 
+Creating cancer (type=0) at -90.6348 -83.4301 0 
+Creating cancer (type=0) at -73.8093 -83.4301 0 
+Creating cancer (type=0) at -56.9839 -83.4301 0 
+Creating cancer (type=0) at -40.1585 -83.4301 0 
+Creating cancer (type=0) at -23.3331 -83.4301 0 
+Creating cancer (type=0) at -6.50766 -83.4301 0 
+Creating cancer (type=0) at 10.3178 -83.4301 0 
+Creating cancer (type=0) at 27.1432 -83.4301 0 
+Creating cancer (type=0) at 43.9686 -83.4301 0 
+Creating cancer (type=0) at 60.794 -83.4301 0 
+Creating cancer (type=0) at 77.6194 -83.4301 0 
+Creating cancer (type=0) at 94.4449 -83.4301 0 
+Creating cancer (type=0) at 111.27 -83.4301 0 
+Creating cancer (type=0) at 128.096 -83.4301 0 
+Creating cancer (type=0) at 144.921 -83.4301 0 
+Creating cancer (type=0) at 161.747 -83.4301 0 
+Creating cancer (type=0) at 178.572 -83.4301 0 
+Creating cancer (type=0) at -183.175 -68.8588 0 
+Creating cancer (type=0) at -166.349 -68.8588 0 
+Creating cancer (type=0) at -149.524 -68.8588 0 
+Creating cancer (type=0) at -132.698 -68.8588 0 
+Creating cancer (type=0) at -115.873 -68.8588 0 
+Creating cancer (type=0) at -99.0475 -68.8588 0 
+Creating cancer (type=0) at -82.2221 -68.8588 0 
+Creating cancer (type=0) at -65.3966 -68.8588 0 
+Creating cancer (type=0) at -48.5712 -68.8588 0 
+Creating cancer (type=0) at -31.7458 -68.8588 0 
+Creating cancer (type=0) at -14.9204 -68.8588 0 
+Creating cancer (type=0) at 1.90505 -68.8588 0 
+Creating cancer (type=0) at 18.7305 -68.8588 0 
+Creating cancer (type=0) at 35.5559 -68.8588 0 
+Creating cancer (type=0) at 52.3813 -68.8588 0 
+Creating cancer (type=0) at 69.2067 -68.8588 0 
+Creating cancer (type=0) at 86.0322 -68.8588 0 
+Creating cancer (type=0) at 102.858 -68.8588 0 
+Creating cancer (type=0) at 119.683 -68.8588 0 
+Creating cancer (type=0) at 136.508 -68.8588 0 
+Creating cancer (type=0) at 153.334 -68.8588 0 
+Creating cancer (type=0) at 170.159 -68.8588 0 
+Creating cancer (type=0) at 186.985 -68.8588 0 
+Creating cancer (type=0) at -191.587 -54.2876 0 
+Creating cancer (type=0) at -174.762 -54.2876 0 
+Creating cancer (type=0) at -157.936 -54.2876 0 
+Creating cancer (type=0) at -141.111 -54.2876 0 
+Creating cancer (type=0) at -124.286 -54.2876 0 
+Creating cancer (type=0) at -107.46 -54.2876 0 
+Creating cancer (type=0) at -90.6348 -54.2876 0 
+Creating cancer (type=0) at -73.8093 -54.2876 0 
+Creating cancer (type=0) at -56.9839 -54.2876 0 
+Creating cancer (type=0) at -40.1585 -54.2876 0 
+Creating cancer (type=0) at -23.3331 -54.2876 0 
+Creating cancer (type=0) at -6.50766 -54.2876 0 
+Creating cancer (type=0) at 10.3178 -54.2876 0 
+Creating cancer (type=0) at 27.1432 -54.2876 0 
+Creating cancer (type=0) at 43.9686 -54.2876 0 
+Creating cancer (type=0) at 60.794 -54.2876 0 
+Creating cancer (type=0) at 77.6194 -54.2876 0 
+Creating cancer (type=0) at 94.4449 -54.2876 0 
+Creating cancer (type=0) at 111.27 -54.2876 0 
+Creating cancer (type=0) at 128.096 -54.2876 0 
+Creating cancer (type=0) at 144.921 -54.2876 0 
+Creating cancer (type=0) at 161.747 -54.2876 0 
+Creating cancer (type=0) at 178.572 -54.2876 0 
+Creating cancer (type=0) at -183.175 -39.7163 0 
+Creating cancer (type=0) at -166.349 -39.7163 0 
+Creating cancer (type=0) at -149.524 -39.7163 0 
+Creating cancer (type=0) at -132.698 -39.7163 0 
+Creating cancer (type=0) at -115.873 -39.7163 0 
+Creating cancer (type=0) at -99.0475 -39.7163 0 
+Creating cancer (type=0) at -82.2221 -39.7163 0 
+Creating cancer (type=0) at -65.3966 -39.7163 0 
+Creating cancer (type=0) at -48.5712 -39.7163 0 
+Creating cancer (type=0) at -31.7458 -39.7163 0 
+Creating cancer (type=0) at -14.9204 -39.7163 0 
+Creating cancer (type=0) at 1.90505 -39.7163 0 
+Creating cancer (type=0) at 18.7305 -39.7163 0 
+Creating cancer (type=0) at 35.5559 -39.7163 0 
+Creating cancer (type=0) at 52.3813 -39.7163 0 
+Creating cancer (type=0) at 69.2067 -39.7163 0 
+Creating cancer (type=0) at 86.0322 -39.7163 0 
+Creating cancer (type=0) at 102.858 -39.7163 0 
+Creating cancer (type=0) at 119.683 -39.7163 0 
+Creating cancer (type=0) at 136.508 -39.7163 0 
+Creating cancer (type=0) at 153.334 -39.7163 0 
+Creating cancer (type=0) at 170.159 -39.7163 0 
+Creating cancer (type=0) at 186.985 -39.7163 0 
+Creating cancer (type=0) at -191.587 -25.1451 0 
+Creating cancer (type=0) at -174.762 -25.1451 0 
+Creating cancer (type=0) at -157.936 -25.1451 0 
+Creating cancer (type=0) at -141.111 -25.1451 0 
+Creating cancer (type=0) at -124.286 -25.1451 0 
+Creating cancer (type=0) at -107.46 -25.1451 0 
+Creating cancer (type=0) at -90.6348 -25.1451 0 
+Creating cancer (type=0) at -73.8093 -25.1451 0 
+Creating cancer (type=0) at -56.9839 -25.1451 0 
+Creating cancer (type=0) at -40.1585 -25.1451 0 
+Creating cancer (type=0) at -23.3331 -25.1451 0 
+Creating cancer (type=0) at -6.50766 -25.1451 0 
+Creating cancer (type=0) at 10.3178 -25.1451 0 
+Creating cancer (type=0) at 27.1432 -25.1451 0 
+Creating cancer (type=0) at 43.9686 -25.1451 0 
+Creating cancer (type=0) at 60.794 -25.1451 0 
+Creating cancer (type=0) at 77.6194 -25.1451 0 
+Creating cancer (type=0) at 94.4449 -25.1451 0 
+Creating cancer (type=0) at 111.27 -25.1451 0 
+Creating cancer (type=0) at 128.096 -25.1451 0 
+Creating cancer (type=0) at 144.921 -25.1451 0 
+Creating cancer (type=0) at 161.747 -25.1451 0 
+Creating cancer (type=0) at 178.572 -25.1451 0 
+Creating cancer (type=0) at 195.397 -25.1451 0 
+Creating cancer (type=0) at -183.175 -10.5739 0 
+Creating cancer (type=0) at -166.349 -10.5739 0 
+Creating cancer (type=0) at -149.524 -10.5739 0 
+Creating cancer (type=0) at -132.698 -10.5739 0 
+Creating cancer (type=0) at -115.873 -10.5739 0 
+Creating cancer (type=0) at -99.0475 -10.5739 0 
+Creating cancer (type=0) at -82.2221 -10.5739 0 
+Creating cancer (type=0) at -65.3966 -10.5739 0 
+Creating cancer (type=0) at -48.5712 -10.5739 0 
+Creating cancer (type=0) at -31.7458 -10.5739 0 
+Creating cancer (type=0) at -14.9204 -10.5739 0 
+Creating cancer (type=0) at 1.90505 -10.5739 0 
+Creating cancer (type=0) at 18.7305 -10.5739 0 
+Creating cancer (type=0) at 35.5559 -10.5739 0 
+Creating cancer (type=0) at 52.3813 -10.5739 0 
+Creating cancer (type=0) at 69.2067 -10.5739 0 
+Creating cancer (type=0) at 86.0322 -10.5739 0 
+Creating cancer (type=0) at 102.858 -10.5739 0 
+Creating cancer (type=0) at 119.683 -10.5739 0 
+Creating cancer (type=0) at 136.508 -10.5739 0 
+Creating cancer (type=0) at 153.334 -10.5739 0 
+Creating cancer (type=0) at 170.159 -10.5739 0 
+Creating cancer (type=0) at 186.985 -10.5739 0 
+Creating cancer (type=0) at -191.587 3.99739 0 
+Creating cancer (type=0) at -174.762 3.99739 0 
+Creating cancer (type=0) at -157.936 3.99739 0 
+Creating cancer (type=0) at -141.111 3.99739 0 
+Creating cancer (type=0) at -124.286 3.99739 0 
+Creating cancer (type=0) at -107.46 3.99739 0 
+Creating cancer (type=0) at -90.6348 3.99739 0 
+Creating cancer (type=0) at -73.8093 3.99739 0 
+Creating cancer (type=0) at -56.9839 3.99739 0 
+Creating cancer (type=0) at -40.1585 3.99739 0 
+Creating cancer (type=0) at -23.3331 3.99739 0 
+Creating cancer (type=0) at -6.50766 3.99739 0 
+Creating cancer (type=0) at 10.3178 3.99739 0 
+Creating cancer (type=0) at 27.1432 3.99739 0 
+Creating cancer (type=0) at 43.9686 3.99739 0 
+Creating cancer (type=0) at 60.794 3.99739 0 
+Creating cancer (type=0) at 77.6194 3.99739 0 
+Creating cancer (type=0) at 94.4449 3.99739 0 
+Creating cancer (type=0) at 111.27 3.99739 0 
+Creating cancer (type=0) at 128.096 3.99739 0 
+Creating cancer (type=0) at 144.921 3.99739 0 
+Creating cancer (type=0) at 161.747 3.99739 0 
+Creating cancer (type=0) at 178.572 3.99739 0 
+Creating cancer (type=0) at 195.397 3.99739 0 
+Creating cancer (type=0) at -183.175 18.5686 0 
+Creating cancer (type=0) at -166.349 18.5686 0 
+Creating cancer (type=0) at -149.524 18.5686 0 
+Creating cancer (type=0) at -132.698 18.5686 0 
+Creating cancer (type=0) at -115.873 18.5686 0 
+Creating cancer (type=0) at -99.0475 18.5686 0 
+Creating cancer (type=0) at -82.2221 18.5686 0 
+Creating cancer (type=0) at -65.3966 18.5686 0 
+Creating cancer (type=0) at -48.5712 18.5686 0 
+Creating cancer (type=0) at -31.7458 18.5686 0 
+Creating cancer (type=0) at -14.9204 18.5686 0 
+Creating cancer (type=0) at 1.90505 18.5686 0 
+Creating cancer (type=0) at 18.7305 18.5686 0 
+Creating cancer (type=0) at 35.5559 18.5686 0 
+Creating cancer (type=0) at 52.3813 18.5686 0 
+Creating cancer (type=0) at 69.2067 18.5686 0 
+Creating cancer (type=0) at 86.0322 18.5686 0 
+Creating cancer (type=0) at 102.858 18.5686 0 
+Creating cancer (type=0) at 119.683 18.5686 0 
+Creating cancer (type=0) at 136.508 18.5686 0 
+Creating cancer (type=0) at 153.334 18.5686 0 
+Creating cancer (type=0) at 170.159 18.5686 0 
+Creating cancer (type=0) at 186.985 18.5686 0 
+Creating cancer (type=0) at -191.587 33.1399 0 
+Creating cancer (type=0) at -174.762 33.1399 0 
+Creating cancer (type=0) at -157.936 33.1399 0 
+Creating cancer (type=0) at -141.111 33.1399 0 
+Creating cancer (type=0) at -124.286 33.1399 0 
+Creating cancer (type=0) at -107.46 33.1399 0 
+Creating cancer (type=0) at -90.6348 33.1399 0 
+Creating cancer (type=0) at -73.8093 33.1399 0 
+Creating cancer (type=0) at -56.9839 33.1399 0 
+Creating cancer (type=0) at -40.1585 33.1399 0 
+Creating cancer (type=0) at -23.3331 33.1399 0 
+Creating cancer (type=0) at -6.50766 33.1399 0 
+Creating cancer (type=0) at 10.3178 33.1399 0 
+Creating cancer (type=0) at 27.1432 33.1399 0 
+Creating cancer (type=0) at 43.9686 33.1399 0 
+Creating cancer (type=0) at 60.794 33.1399 0 
+Creating cancer (type=0) at 77.6194 33.1399 0 
+Creating cancer (type=0) at 94.4449 33.1399 0 
+Creating cancer (type=0) at 111.27 33.1399 0 
+Creating cancer (type=0) at 128.096 33.1399 0 
+Creating cancer (type=0) at 144.921 33.1399 0 
+Creating cancer (type=0) at 161.747 33.1399 0 
+Creating cancer (type=0) at 178.572 33.1399 0 
+Creating cancer (type=0) at 195.397 33.1399 0 
+Creating cancer (type=0) at -183.175 47.7111 0 
+Creating cancer (type=0) at -166.349 47.7111 0 
+Creating cancer (type=0) at -149.524 47.7111 0 
+Creating cancer (type=0) at -132.698 47.7111 0 
+Creating cancer (type=0) at -115.873 47.7111 0 
+Creating cancer (type=0) at -99.0475 47.7111 0 
+Creating cancer (type=0) at -82.2221 47.7111 0 
+Creating cancer (type=0) at -65.3966 47.7111 0 
+Creating cancer (type=0) at -48.5712 47.7111 0 
+Creating cancer (type=0) at -31.7458 47.7111 0 
+Creating cancer (type=0) at -14.9204 47.7111 0 
+Creating cancer (type=0) at 1.90505 47.7111 0 
+Creating cancer (type=0) at 18.7305 47.7111 0 
+Creating cancer (type=0) at 35.5559 47.7111 0 
+Creating cancer (type=0) at 52.3813 47.7111 0 
+Creating cancer (type=0) at 69.2067 47.7111 0 
+Creating cancer (type=0) at 86.0322 47.7111 0 
+Creating cancer (type=0) at 102.858 47.7111 0 
+Creating cancer (type=0) at 119.683 47.7111 0 
+Creating cancer (type=0) at 136.508 47.7111 0 
+Creating cancer (type=0) at 153.334 47.7111 0 
+Creating cancer (type=0) at 170.159 47.7111 0 
+Creating cancer (type=0) at 186.985 47.7111 0 
+Creating cancer (type=0) at -174.762 62.2824 0 
+Creating cancer (type=0) at -157.936 62.2824 0 
+Creating cancer (type=0) at -141.111 62.2824 0 
+Creating cancer (type=0) at -124.286 62.2824 0 
+Creating cancer (type=0) at -107.46 62.2824 0 
+Creating cancer (type=0) at -90.6348 62.2824 0 
+Creating cancer (type=0) at -73.8093 62.2824 0 
+Creating cancer (type=0) at -56.9839 62.2824 0 
+Creating cancer (type=0) at -40.1585 62.2824 0 
+Creating cancer (type=0) at -23.3331 62.2824 0 
+Creating cancer (type=0) at -6.50766 62.2824 0 
+Creating cancer (type=0) at 10.3178 62.2824 0 
+Creating cancer (type=0) at 27.1432 62.2824 0 
+Creating cancer (type=0) at 43.9686 62.2824 0 
+Creating cancer (type=0) at 60.794 62.2824 0 
+Creating cancer (type=0) at 77.6194 62.2824 0 
+Creating cancer (type=0) at 94.4449 62.2824 0 
+Creating cancer (type=0) at 111.27 62.2824 0 
+Creating cancer (type=0) at 128.096 62.2824 0 
+Creating cancer (type=0) at 144.921 62.2824 0 
+Creating cancer (type=0) at 161.747 62.2824 0 
+Creating cancer (type=0) at 178.572 62.2824 0 
+Creating cancer (type=0) at -183.175 76.8536 0 
+Creating cancer (type=0) at -166.349 76.8536 0 
+Creating cancer (type=0) at -149.524 76.8536 0 
+Creating cancer (type=0) at -132.698 76.8536 0 
+Creating cancer (type=0) at -115.873 76.8536 0 
+Creating cancer (type=0) at -99.0475 76.8536 0 
+Creating cancer (type=0) at -82.2221 76.8536 0 
+Creating cancer (type=0) at -65.3966 76.8536 0 
+Creating cancer (type=0) at -48.5712 76.8536 0 
+Creating cancer (type=0) at -31.7458 76.8536 0 
+Creating cancer (type=0) at -14.9204 76.8536 0 
+Creating cancer (type=0) at 1.90505 76.8536 0 
+Creating cancer (type=0) at 18.7305 76.8536 0 
+Creating cancer (type=0) at 35.5559 76.8536 0 
+Creating cancer (type=0) at 52.3813 76.8536 0 
+Creating cancer (type=0) at 69.2067 76.8536 0 
+Creating cancer (type=0) at 86.0322 76.8536 0 
+Creating cancer (type=0) at 102.858 76.8536 0 
+Creating cancer (type=0) at 119.683 76.8536 0 
+Creating cancer (type=0) at 136.508 76.8536 0 
+Creating cancer (type=0) at 153.334 76.8536 0 
+Creating cancer (type=0) at 170.159 76.8536 0 
+Creating cancer (type=0) at -174.762 91.4248 0 
+Creating cancer (type=0) at -157.936 91.4248 0 
+Creating cancer (type=0) at -141.111 91.4248 0 
+Creating cancer (type=0) at -124.286 91.4248 0 
+Creating cancer (type=0) at -107.46 91.4248 0 
+Creating cancer (type=0) at -90.6348 91.4248 0 
+Creating cancer (type=0) at -73.8093 91.4248 0 
+Creating cancer (type=0) at -56.9839 91.4248 0 
+Creating cancer (type=0) at -40.1585 91.4248 0 
+Creating cancer (type=0) at -23.3331 91.4248 0 
+Creating cancer (type=0) at -6.50766 91.4248 0 
+Creating cancer (type=0) at 10.3178 91.4248 0 
+Creating cancer (type=0) at 27.1432 91.4248 0 
+Creating cancer (type=0) at 43.9686 91.4248 0 
+Creating cancer (type=0) at 60.794 91.4248 0 
+Creating cancer (type=0) at 77.6194 91.4248 0 
+Creating cancer (type=0) at 94.4449 91.4248 0 
+Creating cancer (type=0) at 111.27 91.4248 0 
+Creating cancer (type=0) at 128.096 91.4248 0 
+Creating cancer (type=0) at 144.921 91.4248 0 
+Creating cancer (type=0) at 161.747 91.4248 0 
+Creating cancer (type=0) at -166.349 105.996 0 
+Creating cancer (type=0) at -149.524 105.996 0 
+Creating cancer (type=0) at -132.698 105.996 0 
+Creating cancer (type=0) at -115.873 105.996 0 
+Creating cancer (type=0) at -99.0475 105.996 0 
+Creating cancer (type=0) at -82.2221 105.996 0 
+Creating cancer (type=0) at -65.3966 105.996 0 
+Creating cancer (type=0) at -48.5712 105.996 0 
+Creating cancer (type=0) at -31.7458 105.996 0 
+Creating cancer (type=0) at -14.9204 105.996 0 
+Creating cancer (type=0) at 1.90505 105.996 0 
+Creating cancer (type=0) at 18.7305 105.996 0 
+Creating cancer (type=0) at 35.5559 105.996 0 
+Creating cancer (type=0) at 52.3813 105.996 0 
+Creating cancer (type=0) at 69.2067 105.996 0 
+Creating cancer (type=0) at 86.0322 105.996 0 
+Creating cancer (type=0) at 102.858 105.996 0 
+Creating cancer (type=0) at 119.683 105.996 0 
+Creating cancer (type=0) at 136.508 105.996 0 
+Creating cancer (type=0) at 153.334 105.996 0 
+Creating cancer (type=0) at -157.936 120.567 0 
+Creating cancer (type=0) at -141.111 120.567 0 
+Creating cancer (type=0) at -124.286 120.567 0 
+Creating cancer (type=0) at -107.46 120.567 0 
+Creating cancer (type=0) at -90.6348 120.567 0 
+Creating cancer (type=0) at -73.8093 120.567 0 
+Creating cancer (type=0) at -56.9839 120.567 0 
+Creating cancer (type=0) at -40.1585 120.567 0 
+Creating cancer (type=0) at -23.3331 120.567 0 
+Creating cancer (type=0) at -6.50766 120.567 0 
+Creating cancer (type=0) at 10.3178 120.567 0 
+Creating cancer (type=0) at 27.1432 120.567 0 
+Creating cancer (type=0) at 43.9686 120.567 0 
+Creating cancer (type=0) at 60.794 120.567 0 
+Creating cancer (type=0) at 77.6194 120.567 0 
+Creating cancer (type=0) at 94.4449 120.567 0 
+Creating cancer (type=0) at 111.27 120.567 0 
+Creating cancer (type=0) at 128.096 120.567 0 
+Creating cancer (type=0) at 144.921 120.567 0 
+Creating cancer (type=0) at -132.698 135.139 0 
+Creating cancer (type=0) at -115.873 135.139 0 
+Creating cancer (type=0) at -99.0475 135.139 0 
+Creating cancer (type=0) at -82.2221 135.139 0 
+Creating cancer (type=0) at -65.3966 135.139 0 
+Creating cancer (type=0) at -48.5712 135.139 0 
+Creating cancer (type=0) at -31.7458 135.139 0 
+Creating cancer (type=0) at -14.9204 135.139 0 
+Creating cancer (type=0) at 1.90505 135.139 0 
+Creating cancer (type=0) at 18.7305 135.139 0 
+Creating cancer (type=0) at 35.5559 135.139 0 
+Creating cancer (type=0) at 52.3813 135.139 0 
+Creating cancer (type=0) at 69.2067 135.139 0 
+Creating cancer (type=0) at 86.0322 135.139 0 
+Creating cancer (type=0) at 102.858 135.139 0 
+Creating cancer (type=0) at 119.683 135.139 0 
+Creating cancer (type=0) at 136.508 135.139 0 
+Creating cancer (type=0) at -124.286 149.71 0 
+Creating cancer (type=0) at -107.46 149.71 0 
+Creating cancer (type=0) at -90.6348 149.71 0 
+Creating cancer (type=0) at -73.8093 149.71 0 
+Creating cancer (type=0) at -56.9839 149.71 0 
+Creating cancer (type=0) at -40.1585 149.71 0 
+Creating cancer (type=0) at -23.3331 149.71 0 
+Creating cancer (type=0) at -6.50766 149.71 0 
+Creating cancer (type=0) at 10.3178 149.71 0 
+Creating cancer (type=0) at 27.1432 149.71 0 
+Creating cancer (type=0) at 43.9686 149.71 0 
+Creating cancer (type=0) at 60.794 149.71 0 
+Creating cancer (type=0) at 77.6194 149.71 0 
+Creating cancer (type=0) at 94.4449 149.71 0 
+Creating cancer (type=0) at 111.27 149.71 0 
+Creating cancer (type=0) at 128.096 149.71 0 
+Creating cancer (type=0) at -99.0475 164.281 0 
+Creating cancer (type=0) at -82.2221 164.281 0 
+Creating cancer (type=0) at -65.3966 164.281 0 
+Creating cancer (type=0) at -48.5712 164.281 0 
+Creating cancer (type=0) at -31.7458 164.281 0 
+Creating cancer (type=0) at -14.9204 164.281 0 
+Creating cancer (type=0) at 1.90505 164.281 0 
+Creating cancer (type=0) at 18.7305 164.281 0 
+Creating cancer (type=0) at 35.5559 164.281 0 
+Creating cancer (type=0) at 52.3813 164.281 0 
+Creating cancer (type=0) at 69.2067 164.281 0 
+Creating cancer (type=0) at 86.0322 164.281 0 
+Creating cancer (type=0) at 102.858 164.281 0 
+Creating cancer (type=0) at -73.8093 178.852 0 
+Creating cancer (type=0) at -56.9839 178.852 0 
+Creating cancer (type=0) at -40.1585 178.852 0 
+Creating cancer (type=0) at -23.3331 178.852 0 
+Creating cancer (type=0) at -6.50766 178.852 0 
+Creating cancer (type=0) at 10.3178 178.852 0 
+Creating cancer (type=0) at 27.1432 178.852 0 
+Creating cancer (type=0) at 43.9686 178.852 0 
+Creating cancer (type=0) at 60.794 178.852 0 
+Creating cancer (type=0) at 77.6194 178.852 0 
+Creating cancer (type=0) at -48.5712 193.424 0 
+Creating cancer (type=0) at -31.7458 193.424 0 
+Creating cancer (type=0) at -14.9204 193.424 0 
+Creating cancer (type=0) at 1.90505 193.424 0 
+Creating cancer (type=0) at 18.7305 193.424 0 
+Creating cancer (type=0) at 35.5559 193.424 0 
+Done! 
+
+Copying /home/hpc/younge4/install_physicell/PCMM_Model3/data/inputs/ics/cells/model_3/cells.csv to output folder.
+Using PhysiCell version 1.14.2
+	Please cite DOI: 10.1371/journal.pcbi.1005991
+	Project website: http://physicell.org
+
+See ALL_CITATIONS.txt for this list.
+current simulated time: 0 min (max: 10080 min)
+total agents: 511
+interval wall time: 0 days, 0 hours, 0 minutes, and 1.0175e-05 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 1.301e-05 seconds 
+
+
+Using method diffusion_decay_solver__constant_coefficients_LOD_2D (2D LOD with Thomas Algorithm) ... 
+
+current simulated time: 60 min (max: 10080 min)
+total agents: 589
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.48188 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 2.4819 seconds 
+
+current simulated time: 120 min (max: 10080 min)
+total agents: 652
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.56911 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 5.05101 seconds 
+
+current simulated time: 180 min (max: 10080 min)
+total agents: 696
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.64521 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 7.69622 seconds 
+
+current simulated time: 240 min (max: 10080 min)
+total agents: 734
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.7126 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 10.4088 seconds 
+
+current simulated time: 300 min (max: 10080 min)
+total agents: 763
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.75891 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 13.1677 seconds 
+
+current simulated time: 360 min (max: 10080 min)
+total agents: 786
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.79207 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 15.9598 seconds 
+
+current simulated time: 420 min (max: 10080 min)
+total agents: 817
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.83566 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 18.7955 seconds 
+
+current simulated time: 480 min (max: 10080 min)
+total agents: 856
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.89138 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 21.6869 seconds 
+
+current simulated time: 540 min (max: 10080 min)
+total agents: 885
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.94249 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 24.6293 seconds 
+
+current simulated time: 600 min (max: 10080 min)
+total agents: 917
+interval wall time: 0 days, 0 hours, 0 minutes, and 2.99055 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 27.6199 seconds 
+
+current simulated time: 660 min (max: 10080 min)
+total agents: 947
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.03486 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 30.6548 seconds 
+
+current simulated time: 720 min (max: 10080 min)
+total agents: 973
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.08144 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 33.7362 seconds 
+
+current simulated time: 780 min (max: 10080 min)
+total agents: 1003
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.12701 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 36.8632 seconds 
+
+current simulated time: 840 min (max: 10080 min)
+total agents: 1032
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.17644 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 40.0397 seconds 
+
+current simulated time: 900 min (max: 10080 min)
+total agents: 1051
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.22032 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 43.26 seconds 
+
+current simulated time: 960 min (max: 10080 min)
+total agents: 1071
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.25197 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 46.512 seconds 
+
+current simulated time: 1020 min (max: 10080 min)
+total agents: 1091
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.29393 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 49.8059 seconds 
+
+current simulated time: 1080 min (max: 10080 min)
+total agents: 1120
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.31907 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 53.125 seconds 
+
+current simulated time: 1140 min (max: 10080 min)
+total agents: 1153
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.36603 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 56.491 seconds 
+
+current simulated time: 1200 min (max: 10080 min)
+total agents: 1188
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.42839 seconds 
+total wall time: 0 days, 0 hours, 0 minutes, and 59.9194 seconds 
+
+current simulated time: 1260 min (max: 10080 min)
+total agents: 1221
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.50661 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 3.42601 seconds 
+
+current simulated time: 1320 min (max: 10080 min)
+total agents: 1252
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.57495 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 7.00096 seconds 
+
+current simulated time: 1380 min (max: 10080 min)
+total agents: 1277
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.51482 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 10.5158 seconds 
+
+current simulated time: 1440 min (max: 10080 min)
+total agents: 1311
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.53266 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 14.0485 seconds 
+
+current simulated time: 1500 min (max: 10080 min)
+total agents: 1340
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.57149 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 17.6199 seconds 
+
+current simulated time: 1560 min (max: 10080 min)
+total agents: 1371
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.60934 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 21.2293 seconds 
+
+current simulated time: 1620 min (max: 10080 min)
+total agents: 1415
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.67504 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 24.9043 seconds 
+
+current simulated time: 1680 min (max: 10080 min)
+total agents: 1439
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.71298 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 28.6173 seconds 
+
+current simulated time: 1740 min (max: 10080 min)
+total agents: 1475
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.76554 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 32.3829 seconds 
+
+current simulated time: 1800 min (max: 10080 min)
+total agents: 1519
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.84469 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 36.2276 seconds 
+
+current simulated time: 1860 min (max: 10080 min)
+total agents: 1559
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.90797 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 40.1355 seconds 
+
+current simulated time: 1920 min (max: 10080 min)
+total agents: 1596
+interval wall time: 0 days, 0 hours, 0 minutes, and 3.97331 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 44.1088 seconds 
+
+current simulated time: 1980 min (max: 10080 min)
+total agents: 1633
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.04717 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 48.156 seconds 
+
+current simulated time: 2040 min (max: 10080 min)
+total agents: 1671
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.12466 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 52.2807 seconds 
+
+current simulated time: 2100 min (max: 10080 min)
+total agents: 1721
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.20752 seconds 
+total wall time: 0 days, 0 hours, 1 minutes, and 56.4882 seconds 
+
+current simulated time: 2160 min (max: 10080 min)
+total agents: 1754
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.28286 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 0.771075 seconds 
+
+current simulated time: 2220 min (max: 10080 min)
+total agents: 1788
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.33943 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 5.1105 seconds 
+
+current simulated time: 2280 min (max: 10080 min)
+total agents: 1825
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.43335 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 9.54386 seconds 
+
+current simulated time: 2340 min (max: 10080 min)
+total agents: 1862
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.52819 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 14.072 seconds 
+
+current simulated time: 2400 min (max: 10080 min)
+total agents: 1899
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.41179 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 18.4838 seconds 
+
+current simulated time: 2460 min (max: 10080 min)
+total agents: 1943
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.48497 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 22.9688 seconds 
+
+current simulated time: 2520 min (max: 10080 min)
+total agents: 1976
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.55763 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 27.5264 seconds 
+
+current simulated time: 2580 min (max: 10080 min)
+total agents: 2018
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.60839 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 32.1348 seconds 
+
+current simulated time: 2640 min (max: 10080 min)
+total agents: 2063
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.68954 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 36.8244 seconds 
+
+current simulated time: 2700 min (max: 10080 min)
+total agents: 2112
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.79369 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 41.6181 seconds 
+
+current simulated time: 2760 min (max: 10080 min)
+total agents: 2154
+interval wall time: 0 days, 0 hours, 0 minutes, and 4.90214 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 46.5202 seconds 
+
+current simulated time: 2820 min (max: 10080 min)
+total agents: 2209
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.06483 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 51.5851 seconds 
+
+current simulated time: 2880 min (max: 10080 min)
+total agents: 2242
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.16654 seconds 
+total wall time: 0 days, 0 hours, 2 minutes, and 56.7516 seconds 
+
+current simulated time: 2940 min (max: 10080 min)
+total agents: 2295
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.31354 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 2.06514 seconds 
+
+current simulated time: 3000 min (max: 10080 min)
+total agents: 2332
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.45746 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 7.5226 seconds 
+
+current simulated time: 3060 min (max: 10080 min)
+total agents: 2369
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.60243 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 13.125 seconds 
+
+current simulated time: 3120 min (max: 10080 min)
+total agents: 2410
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.71114 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 18.8362 seconds 
+
+current simulated time: 3180 min (max: 10080 min)
+total agents: 2473
+interval wall time: 0 days, 0 hours, 0 minutes, and 5.87182 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 24.708 seconds 
+
+current simulated time: 3240 min (max: 10080 min)
+total agents: 2523
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.03667 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 30.7447 seconds 
+
+current simulated time: 3300 min (max: 10080 min)
+total agents: 2571
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.138 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 36.8827 seconds 
+
+current simulated time: 3360 min (max: 10080 min)
+total agents: 2619
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.13069 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 43.0134 seconds 
+
+current simulated time: 3420 min (max: 10080 min)
+total agents: 2655
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.17622 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 49.1896 seconds 
+
+current simulated time: 3480 min (max: 10080 min)
+total agents: 2697
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.2502 seconds 
+total wall time: 0 days, 0 hours, 3 minutes, and 55.4398 seconds 
+
+current simulated time: 3540 min (max: 10080 min)
+total agents: 2759
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.44787 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 1.88767 seconds 
+
+current simulated time: 3600 min (max: 10080 min)
+total agents: 2810
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.59748 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 8.48515 seconds 
+
+current simulated time: 3660 min (max: 10080 min)
+total agents: 2864
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.57581 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 15.061 seconds 
+
+current simulated time: 3720 min (max: 10080 min)
+total agents: 2919
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.69231 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 21.7533 seconds 
+
+current simulated time: 3780 min (max: 10080 min)
+total agents: 2962
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.8429 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 28.5962 seconds 
+
+current simulated time: 3840 min (max: 10080 min)
+total agents: 3019
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.9649 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 35.5611 seconds 
+
+current simulated time: 3900 min (max: 10080 min)
+total agents: 3072
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.12673 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 42.6878 seconds 
+
+current simulated time: 3960 min (max: 10080 min)
+total agents: 3120
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.04532 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 49.7331 seconds 
+
+current simulated time: 4020 min (max: 10080 min)
+total agents: 3163
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.55098 seconds 
+total wall time: 0 days, 0 hours, 4 minutes, and 56.2841 seconds 
+
+current simulated time: 4080 min (max: 10080 min)
+total agents: 3206
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.6208 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 2.90493 seconds 
+
+current simulated time: 4140 min (max: 10080 min)
+total agents: 3257
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.71734 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 9.62227 seconds 
+
+current simulated time: 4200 min (max: 10080 min)
+total agents: 3324
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.82807 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 16.4503 seconds 
+
+current simulated time: 4260 min (max: 10080 min)
+total agents: 3368
+interval wall time: 0 days, 0 hours, 0 minutes, and 6.94506 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 23.3954 seconds 
+
+current simulated time: 4320 min (max: 10080 min)
+total agents: 3414
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.1139 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 30.5093 seconds 
+
+current simulated time: 4380 min (max: 10080 min)
+total agents: 3465
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.1764 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 37.6857 seconds 
+
+current simulated time: 4440 min (max: 10080 min)
+total agents: 3514
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.3224 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 45.0081 seconds 
+
+current simulated time: 4500 min (max: 10080 min)
+total agents: 3574
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.42479 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 52.4329 seconds 
+
+current simulated time: 4560 min (max: 10080 min)
+total agents: 3644
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.46752 seconds 
+total wall time: 0 days, 0 hours, 5 minutes, and 59.9004 seconds 
+
+current simulated time: 4620 min (max: 10080 min)
+total agents: 3682
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.53859 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 7.43901 seconds 
+
+current simulated time: 4680 min (max: 10080 min)
+total agents: 3748
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.54078 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 14.9798 seconds 
+
+current simulated time: 4740 min (max: 10080 min)
+total agents: 3814
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.66752 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 22.6473 seconds 
+
+current simulated time: 4800 min (max: 10080 min)
+total agents: 3864
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.81464 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 30.462 seconds 
+
+current simulated time: 4860 min (max: 10080 min)
+total agents: 3939
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.87991 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 38.3419 seconds 
+
+current simulated time: 4920 min (max: 10080 min)
+total agents: 3999
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.80408 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 46.146 seconds 
+
+current simulated time: 4980 min (max: 10080 min)
+total agents: 4049
+interval wall time: 0 days, 0 hours, 0 minutes, and 7.90705 seconds 
+total wall time: 0 days, 0 hours, 6 minutes, and 54.053 seconds 
+
+current simulated time: 5040 min (max: 10080 min)
+total agents: 4112
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.01463 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 2.06765 seconds 
+
+current simulated time: 5100 min (max: 10080 min)
+total agents: 4166
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.10039 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 10.168 seconds 
+
+current simulated time: 5160 min (max: 10080 min)
+total agents: 4226
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.23056 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 18.3986 seconds 
+
+current simulated time: 5220 min (max: 10080 min)
+total agents: 4290
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.35825 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 26.7569 seconds 
+
+current simulated time: 5280 min (max: 10080 min)
+total agents: 4344
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.46476 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 35.2216 seconds 
+
+current simulated time: 5340 min (max: 10080 min)
+total agents: 4388
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.55273 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 43.7744 seconds 
+
+current simulated time: 5400 min (max: 10080 min)
+total agents: 4414
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.65981 seconds 
+total wall time: 0 days, 0 hours, 7 minutes, and 52.4342 seconds 
+
+current simulated time: 5460 min (max: 10080 min)
+total agents: 4459
+interval wall time: 0 days, 0 hours, 0 minutes, and 8.81349 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 1.24766 seconds 
+
+current simulated time: 5520 min (max: 10080 min)
+total agents: 4487
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.04128 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 10.2889 seconds 
+
+current simulated time: 5580 min (max: 10080 min)
+total agents: 4533
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.22003 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 19.509 seconds 
+
+current simulated time: 5640 min (max: 10080 min)
+total agents: 4564
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.07216 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 28.5811 seconds 
+
+current simulated time: 5700 min (max: 10080 min)
+total agents: 4605
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.32453 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 37.9057 seconds 
+
+current simulated time: 5760 min (max: 10080 min)
+total agents: 4638
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.56036 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 47.466 seconds 
+
+current simulated time: 5820 min (max: 10080 min)
+total agents: 4678
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.95144 seconds 
+total wall time: 0 days, 0 hours, 8 minutes, and 57.4175 seconds 
+
+current simulated time: 5880 min (max: 10080 min)
+total agents: 4717
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.207 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 7.62445 seconds 
+
+current simulated time: 5940 min (max: 10080 min)
+total agents: 4757
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.1326 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 17.757 seconds 
+
+current simulated time: 6000 min (max: 10080 min)
+total agents: 4796
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.81226 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 27.5693 seconds 
+
+current simulated time: 6060 min (max: 10080 min)
+total agents: 4827
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.0814 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 37.6507 seconds 
+
+current simulated time: 6120 min (max: 10080 min)
+total agents: 4844
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.4921 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 48.1428 seconds 
+
+current simulated time: 6180 min (max: 10080 min)
+total agents: 4877
+interval wall time: 0 days, 0 hours, 0 minutes, and 9.88136 seconds 
+total wall time: 0 days, 0 hours, 9 minutes, and 58.0242 seconds 
+
+current simulated time: 6240 min (max: 10080 min)
+total agents: 4908
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.0073 seconds 
+total wall time: 0 days, 0 hours, 10 minutes, and 8.03155 seconds 
+
+current simulated time: 6300 min (max: 10080 min)
+total agents: 4924
+interval wall time: 0 days, 0 hours, 0 minutes, and 10.4457 seconds 
+total wall time: 0 days, 0 hours, 10 minutes, and 18.4772 seconds 
+
+current simulated time: 6360 min (max: 10080 min)
+total agents: 4954
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.083 seconds 
+total wall time: 0 days, 0 hours, 10 minutes, and 29.5602 seconds 
+
+current simulated time: 6420 min (max: 10080 min)
+total agents: 4978
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.2239 seconds 
+total wall time: 0 days, 0 hours, 10 minutes, and 40.7841 seconds 
+
+current simulated time: 6480 min (max: 10080 min)
+total agents: 4999
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.2915 seconds 
+total wall time: 0 days, 0 hours, 10 minutes, and 52.0756 seconds 
+
+current simulated time: 6540 min (max: 10080 min)
+total agents: 5023
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.4956 seconds 
+total wall time: 0 days, 0 hours, 11 minutes, and 3.57129 seconds 
+
+current simulated time: 6600 min (max: 10080 min)
+total agents: 5045
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.9478 seconds 
+total wall time: 0 days, 0 hours, 11 minutes, and 15.5191 seconds 
+
+current simulated time: 6660 min (max: 10080 min)
+total agents: 5069
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.8424 seconds 
+total wall time: 0 days, 0 hours, 11 minutes, and 27.3615 seconds 
+
+current simulated time: 6720 min (max: 10080 min)
+total agents: 5086
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.5065 seconds 
+total wall time: 0 days, 0 hours, 11 minutes, and 38.8679 seconds 
+
+current simulated time: 6780 min (max: 10080 min)
+total agents: 5095
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.7476 seconds 
+total wall time: 0 days, 0 hours, 11 minutes, and 50.6156 seconds 
+
+current simulated time: 6840 min (max: 10080 min)
+total agents: 5109
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.1216 seconds 
+total wall time: 0 days, 0 hours, 12 minutes, and 2.73718 seconds 
+
+current simulated time: 6900 min (max: 10080 min)
+total agents: 5124
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.0864 seconds 
+total wall time: 0 days, 0 hours, 12 minutes, and 14.8236 seconds 
+
+current simulated time: 6960 min (max: 10080 min)
+total agents: 5150
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.9758 seconds 
+total wall time: 0 days, 0 hours, 12 minutes, and 26.7994 seconds 
+
+current simulated time: 7020 min (max: 10080 min)
+total agents: 5160
+interval wall time: 0 days, 0 hours, 0 minutes, and 11.7562 seconds 
+total wall time: 0 days, 0 hours, 12 minutes, and 38.5556 seconds 
+
+current simulated time: 7080 min (max: 10080 min)
+total agents: 5174
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.0569 seconds 
+total wall time: 0 days, 0 hours, 12 minutes, and 50.6126 seconds 
+
+current simulated time: 7140 min (max: 10080 min)
+total agents: 5192
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.2061 seconds 
+total wall time: 0 days, 0 hours, 13 minutes, and 2.81862 seconds 
+
+current simulated time: 7200 min (max: 10080 min)
+total agents: 5215
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.4953 seconds 
+total wall time: 0 days, 0 hours, 13 minutes, and 15.314 seconds 
+
+current simulated time: 7260 min (max: 10080 min)
+total agents: 5238
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.6159 seconds 
+total wall time: 0 days, 0 hours, 13 minutes, and 27.9299 seconds 
+
+current simulated time: 7320 min (max: 10080 min)
+total agents: 5268
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.7697 seconds 
+total wall time: 0 days, 0 hours, 13 minutes, and 40.6996 seconds 
+
+current simulated time: 7380 min (max: 10080 min)
+total agents: 5268
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.9533 seconds 
+total wall time: 0 days, 0 hours, 13 minutes, and 53.6528 seconds 
+
+current simulated time: 7440 min (max: 10080 min)
+total agents: 5264
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.5682 seconds 
+total wall time: 0 days, 0 hours, 14 minutes, and 6.22104 seconds 
+
+current simulated time: 7500 min (max: 10080 min)
+total agents: 5276
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.4139 seconds 
+total wall time: 0 days, 0 hours, 14 minutes, and 18.635 seconds 
+
+current simulated time: 7560 min (max: 10080 min)
+total agents: 5289
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.4316 seconds 
+total wall time: 0 days, 0 hours, 14 minutes, and 31.0666 seconds 
+
+current simulated time: 7620 min (max: 10080 min)
+total agents: 5295
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.5798 seconds 
+total wall time: 0 days, 0 hours, 14 minutes, and 43.6464 seconds 
+
+current simulated time: 7680 min (max: 10080 min)
+total agents: 5308
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.7267 seconds 
+total wall time: 0 days, 0 hours, 14 minutes, and 56.3731 seconds 
+
+current simulated time: 7740 min (max: 10080 min)
+total agents: 5311
+interval wall time: 0 days, 0 hours, 0 minutes, and 12.9299 seconds 
+total wall time: 0 days, 0 hours, 15 minutes, and 9.30299 seconds 
+
